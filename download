@@ -1,0 +1,14 @@
+# Only the JSON content files may be fetched from this folder
+<IfModule mod_authz_core.c>
+  Require all denied
+  <FilesMatch "\.json$">
+    Require all granted
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order deny,allow
+  Deny from all
+  <FilesMatch "\.json$">
+    Allow from all
+  </FilesMatch>
+</IfModule>

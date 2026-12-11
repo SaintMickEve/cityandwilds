@@ -1,0 +1,13 @@
+# Runtime files the site writes on the server
+storage/*
+!storage/.htaccess
+!storage/.gitkeep
+
+# Local tooling and OS clutter
+*.log
+*.bak
+*.new
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

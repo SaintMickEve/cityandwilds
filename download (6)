@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.php text
+*.js text
+*.css text
+*.json text
+*.svg text
+*.htaccess text
+*.docx binary
+*.png binary
+*.jpg binary
