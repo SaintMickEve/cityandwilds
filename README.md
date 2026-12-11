@@ -24,7 +24,7 @@ For more information and all copyright please visit [labyrinthe.co.uk](https://w
 - **Nothing is stored on the server.** Word and Excel files are generated on request by `api.php` and streamed straight back. Base layouts live in the visitor's browser (localStorage) or in JSON files they save.
 - **Word export** (`lib/DocxBuilder.php`) fills placeholders in the templates in `templates/`: `{{key}}` scalars, `[[LIST:key:n]]` repeating paragraphs, `[[OPT:key]]` paragraphs dropped when empty, `[[BOX]]`/`[[BOXPAD]]` box content and padding.
 - **Excel export** (`lib/XlsxWriter.php`, `lib/BaseExport.php`) writes .xlsx with ZipArchive. Text is always written as text and formulas only through `formula()`, so user input can't become a formula.
-- **Libraries** are vendored in `assets/vendor/` (DOMPurify, Floating UI). No CDN calls.
+- **Libraries** are vendored in `assets/vendor/` (DOMPurify, Floating UI, and JSZip for the desktop app). No CDN calls.
 
 ## Security
 
@@ -43,14 +43,31 @@ downloads/         Blank forms offered for download
 lib/               PHP classes
 storage/           Sessions, rate-limit files and temp exports (must be writable; not in git)
 templates/         Word templates used for exports
+desktop/           Windows desktop app (Tauri source); not uploaded to the web host
+windows/           Ready-built Windows installer and portable exe for the current version
+tools/             build-release.sh: rebuilds every deliverable for a release
+.github/workflows/ GitHub Actions workflow that builds the Windows app
 ```
 
 ## Deploying (Fasthosts or any Apache + PHP 8.3 host)
 
-1. Upload everything except `README.md`, `.gitignore`, `.gitattributes` and `.git/` to the web root.
+1. Upload everything except `desktop/`, `windows/`, `tools/`, `.github/`, `README.md`, `.gitignore`, `.gitattributes` and `.git/` to the web root (or use the website zip that `tools/build-release.sh` makes).
 2. Make sure `storage/` is writable by PHP. The site creates `storage/sessions/` and `storage/ratelimit/` itself.
 3. PHP needs the `zip`, `mbstring` and `json` extensions (standard on Fasthosts).
 4. After changing any JS, CSS or JSON, bump `$v` in `index.php` so browsers pick up the new files.
+
+## Windows desktop app
+
+The `desktop/` folder turns the site into a Windows app with [Tauri](https://tauri.app). It works offline, and builds the Word and Excel files itself instead of using `api.php`.
+
+- **Ready-built files** are in `windows/`: `City-and-Wilds-Info_<version>_x64-setup.exe` (installer) and `City-and-Wilds-Info-<version>-portable.exe` (no install needed). They are rebuilt with every release, so they always match the site in this repository.
+- **GitHub also builds them** on every push (see `.github/workflows/desktop-windows.yml`): open the **Actions** tab, run **Windows desktop app**, and download the **City-and-Wilds-Info-Windows** artifact. Push a tag such as `v1.9.6` to publish a Release.
+
+See [desktop/README.md](desktop/README.md) for details.
+
+## Making a release
+
+`tools/build-release.sh` rebuilds everything from this repository in one go: the Windows app (into `windows/`), the website upload zip, a zip of the Windows files, and a zip of the whole repository. Bump the version first in `index.php` (`$v`), `desktop/package.json`, `desktop/src-tauri/tauri.conf.json` and `desktop/src-tauri/Cargo.toml`; the script stops if they don't match.
 
 ## Running locally
 

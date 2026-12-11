@@ -1,0 +1,3055 @@
+{
+"cols": 4,
+"rows": 4,
+"maxSquares": 64,
+"custom": {
+"maxName": 50,
+"maxText": 150,
+"maxBillets": 999,
+"maxToughness": 999,
+"maxQty": 9999,
+"maxCustom": 30,
+"maxSize": 16,
+"resources": [
+{
+"group": "Coin",
+"items": [
+"Signets"
+]
+},
+{
+"group": "Basic materials",
+"items": [
+"Food",
+"Wood",
+"Timber",
+"Unworked Stone",
+"Worked Stone",
+"Ore",
+"Steel",
+"Oil",
+"Wastage",
+"Animal Wastage"
+]
+},
+{
+"group": "Textiles and goods",
+"items": [
+"Textile",
+"Wool",
+"Linen",
+"Silk",
+"Clothing",
+"Paper",
+"Vellum",
+"Inspiration"
+]
+},
+{
+"group": "Herbal",
+"items": [
+"Tamarisk",
+"Herbal Curative"
+]
+},
+{
+"group": "Magic",
+"items": [
+"Magical Mote (any)",
+"Black Magical Mote",
+"Blue Magical Mote",
+"Brown Magical Mote",
+"Bronze Magical Mote",
+"Ebony Magical Mote",
+"Gold Magical Mote",
+"Green Magical Mote",
+"Grey Magical Mote",
+"Ivory Magical Mote",
+"Jade Magical Mote",
+"Onyx Magical Mote",
+"Red Magical Mote",
+"Silver Magical Mote",
+"White Magical Mote",
+"Magical Ritual",
+"Magical Gem"
+]
+},
+{
+"group": "Faith",
+"items": [
+"Spiritual Mote (any)",
+"Spiritual Mote (goodly)",
+"Spiritual Mote (evil)",
+"Spiritual Ritual",
+"Spiritual Ritual (goodly)",
+"Spiritual Ritual (evil)",
+"Spiritual Gem"
+]
+},
+{
+"group": "Other gems",
+"items": [
+"Neuronic Gem",
+"Earthpower Gem"
+]
+}
+]
+},
+"order": [
+"Signets",
+"Food",
+"Wood",
+"Timber",
+"Unworked Stone",
+"Worked Stone",
+"Ore",
+"Steel",
+"Oil",
+"Wastage",
+"Animal Wastage",
+"Textile",
+"Wool",
+"Linen",
+"Silk",
+"Clothing",
+"Paper",
+"Vellum",
+"Inspiration",
+"Tamarisk",
+"Herbal Curative",
+"Magical Mote (any)",
+"Black Magical Mote",
+"Blue Magical Mote",
+"Brown Magical Mote",
+"Bronze Magical Mote",
+"Ebony Magical Mote",
+"Gold Magical Mote",
+"Green Magical Mote",
+"Grey Magical Mote",
+"Ivory Magical Mote",
+"Jade Magical Mote",
+"Onyx Magical Mote",
+"Red Magical Mote",
+"Silver Magical Mote",
+"White Magical Mote",
+"Magical Ritual",
+"Magical Gem",
+"Spiritual Mote (any)",
+"Spiritual Mote (goodly)",
+"Spiritual Mote (evil)",
+"Spiritual Ritual",
+"Spiritual Ritual (goodly)",
+"Spiritual Ritual (evil)",
+"Spiritual Gem",
+"Neuronic Gem",
+"Earthpower Gem"
+],
+"choices": {
+"colour": {
+"label": "Colour of magic",
+"options": [
+"Black",
+"Blue",
+"Brown",
+"Bronze",
+"Ebony",
+"Gold",
+"Green",
+"Grey",
+"Ivory",
+"Jade",
+"Onyx",
+"Red",
+"Silver",
+"White"
+]
+},
+"object": {
+"label": "Chosen object",
+"options": [
+"Wood",
+"Unworked Stone",
+"Ore",
+"Wool",
+"Linen",
+"Silk",
+"Oil",
+"Timber",
+"Wastage",
+"Worked Stone",
+"Paper",
+"Steel",
+"Tamarisk",
+"Food",
+"Clothing",
+"Inspiration"
+]
+}
+},
+"buildings": [
+{
+"id": "farm-food",
+"name": "Farm – Food",
+"label": "Farm – Food (1)",
+"level": "1",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+}
+],
+"output": [
+{
+"r": "Food",
+"q": 15
+},
+{
+"r": "Wastage",
+"q": 10
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "5",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "Requires 2 squares",
+"wiki": "bld-farm-food",
+"choice": null,
+"page": 68
+},
+{
+"id": "farm-textiles-wool",
+"name": "Farm – Textiles (Wool)",
+"label": "Farm – Wool (1)",
+"level": "1",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+}
+],
+"output": [
+{
+"r": "Wool",
+"q": 10
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "5",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "Requires 2 squares. One of the three types of Farm – Textiles (Wool, Linen and Silk).",
+"wiki": "bld-farm-textiles",
+"choice": null,
+"page": 68
+},
+{
+"id": "farm-textiles-linen",
+"name": "Farm – Textiles (Linen)",
+"label": "Farm – Linen (1)",
+"level": "1",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+}
+],
+"output": [
+{
+"r": "Linen",
+"q": 10
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "5",
+"creation": "150s, 5 Timber, 5 Worked Stone",
+"repair": "100s",
+"notes": "Requires 2 squares. One of the three types of Farm – Textiles (Wool, Linen and Silk).",
+"wiki": "bld-farm-textiles",
+"choice": null,
+"page": 68
+},
+{
+"id": "farm-textiles-silk",
+"name": "Farm – Textiles (Silk)",
+"label": "Farm – Silk (1)",
+"level": "1",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 50
+}
+],
+"output": [
+{
+"r": "Silk",
+"q": 5
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "5",
+"creation": "300s, 5 Timber, 5 Worked Stone",
+"repair": "140s",
+"notes": "Requires 2 squares. One of the three types of Farm – Textiles (Wool, Linen and Silk).",
+"wiki": "bld-farm-textiles",
+"choice": null,
+"page": 68
+},
+{
+"id": "farm-tamarisk",
+"name": "Farm – Tamarisk",
+"label": "Farm – Tamarisk (1)",
+"level": "1",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 50
+}
+],
+"output": [
+{
+"r": "Tamarisk",
+"q": 1
+},
+{
+"r": "Wastage",
+"q": 1
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "300s, 5 Timber, 5 Worked Stone, 6 Tamarisk",
+"repair": "140s",
+"notes": "Requires 2 squares",
+"wiki": "bld-farm-tamarisk",
+"choice": null,
+"page": 68
+},
+{
+"id": "stone-masonry",
+"name": "Stone Masonry",
+"label": "Stone Masonry (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Oil",
+"q": 1
+},
+{
+"r": "Unworked Stone",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Worked Stone",
+"q": 1
+}
+],
+"effects": [],
+"special": "[X] Worked Stone",
+"specialCost": "[X] Unworked Stone, 10s, 1 Oil",
+"billets": 0,
+"toughness": "6",
+"creation": "100s, 10 Worked Stone, 5 Timber",
+"repair": "80s, 5 Worked Stone",
+"notes": "",
+"wiki": "bld-stone-masonry",
+"choice": null,
+"page": 68
+},
+{
+"id": "lumber-mill",
+"name": "Lumber Mill",
+"label": "Lumber Mill (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Oil",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Timber",
+"q": 1
+}
+],
+"effects": [],
+"special": "[X] Timber",
+"specialCost": "[X] Wood, 10s, 1 Oil",
+"billets": 0,
+"toughness": "5",
+"creation": "100s, 10 Timber, 5 Worked Stone",
+"repair": "80s, 5 Timber",
+"notes": "",
+"wiki": "bld-lumber-mill",
+"choice": null,
+"page": 68
+},
+{
+"id": "oilery",
+"name": "Oilery",
+"label": "Oilery (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Wastage",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Oil",
+"q": 1
+}
+],
+"effects": [],
+"special": "5 Oil",
+"specialCost": "10 Wastage, 10s",
+"billets": 0,
+"toughness": "4",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "",
+"wiki": "bld-oilery",
+"choice": null,
+"page": 68
+},
+{
+"id": "forge",
+"name": "Forge",
+"label": "Forge (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 50
+},
+{
+"r": "Ore",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Steel",
+"q": 1
+}
+],
+"effects": [],
+"special": "[X] Steel",
+"specialCost": "[X] Ore, 50s",
+"billets": 0,
+"toughness": "7",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "",
+"wiki": "bld-forge",
+"choice": null,
+"page": 69
+},
+{
+"id": "wizard-tower",
+"name": "Wizard Tower",
+"label": "Wizard Tower (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Paper",
+"q": 1
+},
+{
+"r": "Inspiration",
+"q": 1
+}
+],
+"output": [
+{
+"r": "{choice} Magical Mote",
+"q": 1
+}
+],
+"effects": [],
+"special": "1 Magical Ritual",
+"specialCost": "20s, 10 Paper, 5 Wood",
+"billets": 0,
+"toughness": "4",
+"creation": "100s, 5 Timber, 5 Worked Stone, 1 Magical Gem",
+"repair": "80s",
+"notes": "Choose a colour of magic when creating",
+"wiki": "bld-wizard-tower",
+"choice": "colour",
+"page": 69
+},
+{
+"id": "shrine-to-the-dragon",
+"name": "Shrine to the Dragon",
+"label": "Shrine to the Dragon (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Inspiration",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "+1 Draconic Power of initial colour",
+"specialCost": "4 Magical Motes of initial colour",
+"billets": 0,
+"toughness": "6",
+"creation": "100s, 5 Timber, 5 Stone, 1 Magical Gem",
+"repair": "80s",
+"notes": "Choose a colour of magic when creating",
+"wiki": "bld-shrine-to-the-dragon",
+"choice": null,
+"page": 69
+},
+{
+"id": "priestly-sanctuary",
+"name": "Priestly Sanctuary",
+"label": "Priestly Sanctuary (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Paper",
+"q": 1
+},
+{
+"r": "Inspiration",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Spiritual Mote (initial faith/alignment)",
+"q": 1
+}
+],
+"effects": [],
+"special": "1 Spirit Ritual",
+"specialCost": "20s, 10 Paper, 5 Wood",
+"billets": 0,
+"toughness": "5",
+"creation": "100s, 5 Timber, 5 Worked Stone, 1 Spirit Gem",
+"repair": "80s",
+"notes": "Choose a faith or an alignment when creating",
+"wiki": "bld-priestly-sanctuary",
+"choice": null,
+"page": 69
+},
+{
+"id": "shrine-to-the-gods",
+"name": "Shrine to the Gods",
+"label": "Shrine to the Gods (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Inspiration",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "+1 Deific Power in initial faith to the City this building is in",
+"specialCost": "4 Spiritual Motes of initial faith",
+"billets": 0,
+"toughness": "6",
+"creation": "100s, 5 Timber, 5 Worked Stone, 1 Spirit Gem",
+"repair": "80s",
+"notes": "Choose a faith on creation",
+"wiki": "bld-shrine-to-the-gods",
+"choice": null,
+"page": 69
+},
+{
+"id": "apothecary",
+"name": "Apothecary",
+"label": "Apothecary (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Wastage",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Herbal Curative",
+"specialCost": "50s, 1 Tamarisk, 1 Wastage",
+"billets": 0,
+"toughness": "5",
+"creation": "300s, 5 Timber, 5 Worked Stone",
+"repair": "140s",
+"notes": "",
+"wiki": "bld-apothecary",
+"choice": null,
+"page": 69
+},
+{
+"id": "paper-mill",
+"name": "Paper Mill",
+"label": "Paper Mill (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Timber",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Paper",
+"q": 1
+}
+],
+"effects": [],
+"special": "[X] Paper, [Y] Vellum",
+"specialCost": "[X] Timber, [4Y] Wastage",
+"billets": 0,
+"toughness": "5",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "",
+"wiki": "bld-paper-mill",
+"choice": null,
+"page": 70
+},
+{
+"id": "scriptorium",
+"name": "Scriptorium",
+"label": "Scriptorium (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 50
+},
+{
+"r": "Paper",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Inspiration",
+"q": 1
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "2",
+"creation": "200s, 10 Paper, 5 Timber, 5 Worked Stone",
+"repair": "180s, 5 Paper",
+"notes": "",
+"wiki": "bld-scriptorium",
+"choice": null,
+"page": 70
+},
+{
+"id": "dock",
+"name": "Dock",
+"label": "Dock (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Timber",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Ship Repair",
+"specialCost": "See Ship Repair Costs",
+"billets": 0,
+"toughness": "8",
+"creation": "200s, 10 Timber, 5 Worked Stone",
+"repair": "180s, 5 Timber",
+"notes": "Must be in a coastal city",
+"wiki": "bld-dock",
+"choice": null,
+"page": 70
+},
+{
+"id": "shipyard",
+"name": "Shipyard",
+"label": "Shipyard (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Timber",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Sloop",
+"specialCost": "100s, 10 Timber, 5 Textiles",
+"billets": 0,
+"toughness": "8",
+"creation": "200s, 10 Timber, 5 Worked Stone",
+"repair": "180s, 5 Timber",
+"notes": "Must be in a coastal city",
+"wiki": "bld-shipyard",
+"choice": null,
+"page": 70
+},
+{
+"id": "haberdashery",
+"name": "Haberdashery",
+"label": "Haberdashery (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Textile",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Clothing",
+"q": 1
+}
+],
+"effects": [],
+"special": "[X] Clothing",
+"specialCost": "[X] Textile, 10s",
+"billets": 0,
+"toughness": "3",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "",
+"wiki": "bld-haberdashery",
+"choice": null,
+"page": 70
+},
+{
+"id": "business-hospitality",
+"name": "Business – Hospitality",
+"label": "Business – Hospitality (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Food",
+"q": 10
+}
+],
+"output": [
+{
+"r": "Signets",
+"q": 50
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "5",
+"creation": "300s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "",
+"wiki": "bld-business-hospitality",
+"choice": null,
+"page": 70
+},
+{
+"id": "business-retail",
+"name": "Business – Retail",
+"label": "Business – Retail (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "{choice}",
+"q": 15
+}
+],
+"output": [
+{
+"r": "Signets",
+"q": 40
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "5",
+"creation": "300s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "Choose an object on creation",
+"wiki": "bld-business-retail",
+"choice": "object",
+"page": 70
+},
+{
+"id": "business-haulage",
+"name": "Business – Haulage",
+"label": "Business – Haulage (1)",
+"level": "1",
+"squares": 2,
+"upkeep": [
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Signets",
+"q": 40
+}
+],
+"effects": [],
+"special": "Generate a fast shipping number for one trade",
+"specialCost": "40s",
+"billets": 0,
+"toughness": "5",
+"creation": "300s, 5 Timber, 5 Worked Stone",
+"repair": "80s",
+"notes": "Requires 2 squares",
+"wiki": "bld-business-haulage",
+"choice": null,
+"page": 71
+},
+{
+"id": "garrison",
+"name": "Garrison",
+"label": "Garrison (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 30
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 1
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Soldiers",
+"specialCost": "100s, 30 Steel, 30 Clothing",
+"billets": 30,
+"toughness": "8",
+"creation": "100s, 5 Steel, 5 Timber, 10 Worked Stone",
+"repair": "100s, 5 Steel",
+"notes": "",
+"wiki": "bld-garrison",
+"choice": null,
+"page": 71
+},
+{
+"id": "reconnaissance-outpost",
+"name": "Reconnaissance Outpost",
+"label": "Reconnaissance Outpost (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 1
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "15 Scouts",
+"specialCost": "300s, 15 Steel, 15 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "100s, 5 Steel, 5 Timber, 5 Worked Stone",
+"repair": "100s, 2 Steel",
+"notes": "",
+"wiki": "bld-reconnaissance-outpost",
+"choice": null,
+"page": 71
+},
+{
+"id": "maritime-outpost",
+"name": "Maritime Outpost",
+"label": "Maritime Outpost (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 30
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 1
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "15 Sailors",
+"specialCost": "100s, 15 Steel, 15 Clothing",
+"billets": 30,
+"toughness": "8",
+"creation": "100s, 5 Steel, 5 Timber, 10 Worked Stone",
+"repair": "100s, 2 Steel",
+"notes": "",
+"wiki": "bld-maritime-outpost",
+"choice": null,
+"page": 71
+},
+{
+"id": "barracks",
+"name": "Barracks",
+"label": "Barracks (1)",
+"level": "1",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 30
+},
+{
+"r": "Textile",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 120,
+"toughness": "10",
+"creation": "100s, 5 Timber, 5 Worked Stone",
+"repair": "10s",
+"notes": "",
+"wiki": "bld-barracks",
+"choice": null,
+"page": 71
+},
+{
+"id": "farm-food-2",
+"name": "Farm – Food 2",
+"label": "Farm – Food (2)",
+"level": "2",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+}
+],
+"output": [
+{
+"r": "Food",
+"q": 25
+},
+{
+"r": "Wastage",
+"q": 20
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "6",
+"creation": "+250s from Farm – Food",
+"repair": "100s",
+"notes": "Requires 2 squares (total)",
+"wiki": "bld-farm-food-2",
+"choice": null,
+"page": 71
+},
+{
+"id": "farm-textiles-2-wool",
+"name": "Farm – Textiles 2 (Wool)",
+"label": "Farm – Wool (2)",
+"level": "2",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+}
+],
+"output": [
+{
+"r": "Wool",
+"q": 15
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "6",
+"creation": "+250s from Farm – Textiles",
+"repair": "100s",
+"notes": "Requires 2 squares. One of the three types of Farm – Textiles (Wool, Linen and Silk).",
+"wiki": "bld-farm-textiles-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "farm-textiles-2-linen",
+"name": "Farm – Textiles 2 (Linen)",
+"label": "Farm – Linen (2)",
+"level": "2",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 30
+}
+],
+"output": [
+{
+"r": "Linen",
+"q": 15
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "6",
+"creation": "+250s from Farm – Textiles",
+"repair": "100s",
+"notes": "Requires 2 squares. One of the three types of Farm – Textiles (Wool, Linen and Silk).",
+"wiki": "bld-farm-textiles-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "farm-textiles-2-silk",
+"name": "Farm – Textiles 2 (Silk)",
+"label": "Farm – Silk (2)",
+"level": "2",
+"squares": 2,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+}
+],
+"output": [
+{
+"r": "Silk",
+"q": 8
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "6",
+"creation": "+250s from Farm – Textiles",
+"repair": "100s",
+"notes": "Requires 2 squares. One of the three types of Farm – Textiles (Wool, Linen and Silk).",
+"wiki": "bld-farm-textiles-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "stone-masonry-2",
+"name": "Stone Masonry 2",
+"label": "Stone Masonry (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Oil",
+"q": 1
+},
+{
+"r": "Unworked Stone",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Worked Stone",
+"q": 3
+}
+],
+"effects": [],
+"special": "[3X] Worked Stone",
+"specialCost": "[X] Unworked Stone, 10s, 1 Oil",
+"billets": 0,
+"toughness": "7",
+"creation": "+250s from Stone Masonry",
+"repair": "80s, 5 Worked Stone",
+"notes": "",
+"wiki": "bld-stone-masonry-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "lumber-mill-2",
+"name": "Lumber Mill 2",
+"label": "Lumber Mill (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Oil",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Timber",
+"q": 3
+}
+],
+"effects": [],
+"special": "[3X] Timber",
+"specialCost": "[X] Wood, 10s, 1 Oil",
+"billets": 0,
+"toughness": "6",
+"creation": "+250s from Lumber Mill",
+"repair": "80s, 5 Timber",
+"notes": "",
+"wiki": "bld-lumber-mill-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "oilery-2",
+"name": "Oilery 2",
+"label": "Oilery (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Wastage",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Oil",
+"q": 2
+}
+],
+"effects": [],
+"special": "10 Oil",
+"specialCost": "10 Wastage, 10s",
+"billets": 0,
+"toughness": "4",
+"creation": "+250s from Oilery",
+"repair": "100s",
+"notes": "",
+"wiki": "bld-oilery-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "forge-2",
+"name": "Forge 2",
+"label": "Forge (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 100
+},
+{
+"r": "Ore",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Steel",
+"q": 3
+}
+],
+"effects": [],
+"special": "[3X] Steel",
+"specialCost": "[X] Ore, 100s",
+"billets": 0,
+"toughness": "8",
+"creation": "+250s from Forge",
+"repair": "100s",
+"notes": "",
+"wiki": "bld-forge-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "paper-mill-2",
+"name": "Paper Mill 2",
+"label": "Paper Mill (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Timber",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Paper",
+"q": 3
+}
+],
+"effects": [],
+"special": "[3X] Paper, [Y] Vellum",
+"specialCost": "[X] Timber, [2Y] Animal Wastage",
+"billets": 0,
+"toughness": "6",
+"creation": "+250s from Paper Mill",
+"repair": "100s",
+"notes": "",
+"wiki": "bld-paper-mill-2",
+"choice": null,
+"page": 72
+},
+{
+"id": "house-of-healing-2",
+"name": "House of Healing 2",
+"label": "House of Healing (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Paper",
+"q": 1
+},
+{
+"r": "Spiritual Ritual (initial faith/alignment)",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Restores all troops in your party to life that perished last turn"
+],
+"special": "Restores all troops in your party to life that perished last turn",
+"specialCost": "20s, 1 Paper, 1 Spiritual Ritual of initial faith/alignment",
+"billets": 0,
+"toughness": "5",
+"creation": "+250s, +5 Spiritual Motes of upgraded faith or alignment from Priestly Sanctuary (goodly)",
+"repair": "80s",
+"notes": "Upgrade of a goodly Priestly Sanctuary",
+"wiki": "bld-house-of-healing-2",
+"choice": null,
+"page": 73
+},
+{
+"id": "necropolis-2",
+"name": "Necropolis 2",
+"label": "Necropolis (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Paper",
+"q": 1
+},
+{
+"r": "Spiritual Ritual (initial faith/alignment)",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Restores all troops in your party to life that perished last turn as Zombies"
+],
+"special": "Restores all troops in your party to life that perished last turn as Zombies",
+"specialCost": "20s, 1 Paper, 1 Spiritual Ritual of initial faith/alignment",
+"billets": 0,
+"toughness": "5",
+"creation": "+250s, +5 Spiritual Motes of upgraded faith or alignment from Priestly Sanctuary (evil)",
+"repair": "80s",
+"notes": "Upgrade of an evil Priestly Sanctuary",
+"wiki": "bld-necropolis-2",
+"choice": null,
+"page": 73
+},
+{
+"id": "scriptorium-2",
+"name": "Scriptorium 2",
+"label": "Scriptorium (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 100
+},
+{
+"r": "Paper",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Inspiration",
+"q": 3
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "2",
+"creation": "+500s from Scriptorium 1",
+"repair": "250s, 10 Paper",
+"notes": "Corrected stats: the printed rulebook (p. 73) lists different figures for this building",
+"wiki": "bld-scriptorium-2",
+"choice": null,
+"page": 73
+},
+{
+"id": "research-library",
+"name": "Research Library",
+"label": "Research Library (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Paper",
+"q": 1
+},
+{
+"r": "Inspiration",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 chosen Level 3 or lower Plan",
+"specialCost": "10 Paper, 5 Inspiration",
+"billets": 0,
+"toughness": "2",
+"creation": "+500s from Scriptorium",
+"repair": "250s, 10 Paper",
+"notes": "Upgrade of a Scriptorium",
+"wiki": "bld-research-library",
+"choice": null,
+"page": 73
+},
+{
+"id": "shipyard-2",
+"name": "Shipyard 2",
+"label": "Shipyard (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 10
+},
+{
+"r": "Timber",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Schooner",
+"specialCost": "250s, 15 Timber, 10 Textiles",
+"billets": 0,
+"toughness": "8",
+"creation": "+250s from Shipyard",
+"repair": "180s, 5 Timber",
+"notes": "Must be in a coastal city",
+"wiki": "bld-shipyard-2",
+"choice": null,
+"page": 73
+},
+{
+"id": "haberdashery-2",
+"name": "Haberdashery 2",
+"label": "Haberdashery (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 20
+},
+{
+"r": "Textile",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Clothing",
+"q": 3
+}
+],
+"effects": [],
+"special": "[3X] Clothing",
+"specialCost": "[X] Textile, 10s",
+"billets": 0,
+"toughness": "4",
+"creation": "+250s from Haberdashery",
+"repair": "100s",
+"notes": "",
+"wiki": "bld-haberdashery-2",
+"choice": null,
+"page": 73
+},
+{
+"id": "business-hospitality-2",
+"name": "Business – Hospitality 2",
+"label": "Business – Hospitality (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Food",
+"q": 10
+}
+],
+"output": [
+{
+"r": "Signets",
+"q": 100
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "6",
+"creation": "+500s from Business – Hospitality",
+"repair": "100s",
+"notes": "",
+"wiki": "bld-business-hospitality-2",
+"choice": null,
+"page": 74
+},
+{
+"id": "business-retail-2",
+"name": "Business – Retail 2",
+"label": "Business – Retail (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "{choice}",
+"q": 15
+}
+],
+"output": [
+{
+"r": "Signets",
+"q": 80
+}
+],
+"effects": [],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "6",
+"creation": "+500s from Business – Retail",
+"repair": "100s",
+"notes": "",
+"wiki": "bld-business-retail-2",
+"choice": "object",
+"page": 74
+},
+{
+"id": "business-haulage-2",
+"name": "Business – Haulage 2",
+"label": "Business – Haulage (2)",
+"level": "2",
+"squares": 2,
+"upkeep": [
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [
+{
+"r": "Signets",
+"q": 80
+}
+],
+"effects": [],
+"special": "Generate a fast shipping number for one trade",
+"specialCost": "40s",
+"billets": 0,
+"toughness": "5",
+"creation": "+500s from Business – Haulage",
+"repair": "100s",
+"notes": "Requires 2 squares",
+"wiki": "bld-business-haulage-2",
+"choice": null,
+"page": 74
+},
+{
+"id": "garrison-2",
+"name": "Garrison 2",
+"label": "Garrison (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Veteran Soldiers",
+"specialCost": "350s, 30 Steel, 30 Clothing",
+"billets": 60,
+"toughness": "8",
+"creation": "+350s, +10 Steel from Garrison",
+"repair": "100s, 10 Steel",
+"notes": "",
+"wiki": "bld-garrison-2",
+"choice": null,
+"page": 74
+},
+{
+"id": "maritime-outpost-2",
+"name": "Maritime Outpost 2",
+"label": "Maritime Outpost (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "15 Able Sailors",
+"specialCost": "350s, 15 Steel, 15 Clothing",
+"billets": 30,
+"toughness": "8",
+"creation": "+350s, +10 Timber from Maritime Outpost",
+"repair": "100s, 2 Steel",
+"notes": "",
+"wiki": "bld-maritime-outpost-2",
+"choice": null,
+"page": 74
+},
+{
+"id": "reconnaissance-outpost-2",
+"name": "Reconnaissance Outpost 2",
+"label": "Reconnaissance Outpost (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "[X] Thugs",
+"specialCost": "150s, [X] Scouts, [X] Steel, [X] Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel from Reconnaissance Outpost",
+"repair": "100s, 10 Steel",
+"notes": "",
+"wiki": "bld-reconnaissance-outpost-2",
+"choice": null,
+"page": 74
+},
+{
+"id": "assassin-guild",
+"name": "Assassin Guild",
+"label": "Assassin Guild (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Assassin",
+"specialCost": "150s, 1 Scout, 1 Steel, 1 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel from Reconnaissance Outpost",
+"repair": "100s, 10 Steel",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-assassin-guild",
+"choice": null,
+"page": 74
+},
+{
+"id": "ordinary-building-2",
+"name": "“Ordinary Building” 2",
+"label": "“Ordinary Building” (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Spy",
+"specialCost": "150s, 1 Scout, 1 Steel, 1 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel from Reconnaissance Outpost",
+"repair": "100s, 10 Steel",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-ordinary-building-2",
+"choice": null,
+"page": 75
+},
+{
+"id": "pathfinder-guild-2",
+"name": "Pathfinder Guild 2",
+"label": "Pathfinder Guild (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Pathfinder",
+"specialCost": "150s, 1 Scout, 1 Steel, 1 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel from Reconnaissance Outpost",
+"repair": "100s, 10 Steel",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-pathfinder-guild-2",
+"choice": null,
+"page": 75
+},
+{
+"id": "draconic-outpost-2",
+"name": "Draconic Outpost 2",
+"label": "Draconic Outpost (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Rogue",
+"specialCost": "150s, 1 Scout, 1 Steel, 1 Clothing, 1 Magical Gem",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel, +1 Magic Gem from Reconnaissance Outpost",
+"repair": "100s, 1 Magical Gem",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-draconic-outpost-2",
+"choice": null,
+"page": 75
+},
+{
+"id": "outpost-of-faith-2",
+"name": "Outpost of Faith 2",
+"label": "Outpost of Faith (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Wayfinder",
+"specialCost": "",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel, +1 Spirit Gem from Reconnaissance Outpost",
+"repair": "100s, 1 Spiritual Gem",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-outpost-of-faith-2",
+"choice": null,
+"page": 75
+},
+{
+"id": "awakened-outpost-2",
+"name": "Awakened Outpost 2",
+"label": "Awakened Outpost (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Awakener",
+"specialCost": "150s, 1 Scout, 1 Steel, 1 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel, +1 Neuronic Gem from Reconnaissance Outpost",
+"repair": "100s, 1 Neuronic Gem",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-awakened-outpost-2",
+"choice": null,
+"page": 75
+},
+{
+"id": "wilderness-outpost-2",
+"name": "Wilderness Outpost 2",
+"label": "Wilderness Outpost (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Leywalker",
+"specialCost": "150s, 1 Scout, 1 Steel, 1 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel, +1 Earthpower Gem from Reconnaissance Outpost",
+"repair": "100s, 1 Earthpower Gem",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-wilderness-outpost-2",
+"choice": null,
+"page": 75
+},
+{
+"id": "forging-outpost-2",
+"name": "Forging Outpost 2",
+"label": "Forging Outpost (2)",
+"level": "2",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 60
+},
+{
+"r": "Steel",
+"q": 2
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Artificer",
+"specialCost": "150s, 1 Scout, 15 Steel, 1 Clothing",
+"billets": 15,
+"toughness": "6",
+"creation": "+250s, +10 Steel, +10 Ore from Reconnaissance Outpost",
+"repair": "100s, 10 Steel",
+"notes": "Upgrade of a Reconnaissance Outpost",
+"wiki": "bld-forging-outpost-2",
+"choice": null,
+"page": 76
+},
+{
+"id": "bowyer-3",
+"name": "Bowyer 3",
+"label": "Bowyer (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 10
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 2
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Archers",
+"specialCost": "200s, 15 Steel, 30 Wood",
+"billets": 60,
+"toughness": "6",
+"creation": "+150s, +30 Timber from Garrison 2",
+"repair": "120s, 10 Wood",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-bowyer-3",
+"choice": null,
+"page": 76
+},
+{
+"id": "pike-garrison-3",
+"name": "Pike Garrison 3",
+"label": "Pike Garrison (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 10
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Pikers",
+"specialCost": "200s, 15 Steel, 30 Wood",
+"billets": 60,
+"toughness": "8",
+"creation": "+150s, +30 Timber from Garrison 2",
+"repair": "120s, 10 Wood",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-pike-garrison-3",
+"choice": null,
+"page": 76
+},
+{
+"id": "banneret-garrison-3",
+"name": "Banneret Garrison 3",
+"label": "Banneret Garrison (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Steel",
+"q": 10
+},
+{
+"r": "Wood",
+"q": 1
+},
+{
+"r": "Clothing",
+"q": 3
+},
+{
+"r": "Oil",
+"q": 2
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Knights",
+"specialCost": "200s, 30 Steel, 10 Wood",
+"billets": 60,
+"toughness": "9",
+"creation": "+150s, +15 Steel from Garrison 2",
+"repair": "240s, 15 Steel",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-banneret-garrison-3",
+"choice": null,
+"page": 76
+},
+{
+"id": "military-stables-3",
+"name": "Military Stables 3",
+"label": "Military Stables (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Food",
+"q": 15
+},
+{
+"r": "Steel",
+"q": 5
+},
+{
+"r": "Wood",
+"q": 1
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Cavalry",
+"specialCost": "200s, 30 Steel, 15 Food, 5 Wood",
+"billets": 60,
+"toughness": "7",
+"creation": "+150s, +10 Steel, +10 Wood from Garrison 2",
+"repair": "250s, 15 Food",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-military-stables-3",
+"choice": null,
+"page": 76
+},
+{
+"id": "spell-garrison-3",
+"name": "Spell Garrison 3",
+"label": "Spell Garrison (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Magical Mote (any)",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Spellblades",
+"specialCost": "200s, 2 Magical Rituals, 10 Wood",
+"billets": 60,
+"toughness": "6",
+"creation": "+150s, +1 Magic Ritual from Garrison 2",
+"repair": "120s, 1 Magical Ritual",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-spell-garrison-3",
+"choice": null,
+"page": 77
+},
+{
+"id": "holy-garrison-3",
+"name": "Holy Garrison 3",
+"label": "Holy Garrison (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Spiritual Mote (goodly)",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Templars",
+"specialCost": "200s, 2 Spiritual Rituals (goodly), 10 Wood",
+"billets": 60,
+"toughness": "7",
+"creation": "+150s, +1 Spiritual Ritual (goodly) from Garrison 2",
+"repair": "120s, 1 Spiritual Ritual (goodly)",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-holy-garrison-3",
+"choice": null,
+"page": 77
+},
+{
+"id": "unholy-garrison-3",
+"name": "Unholy Garrison 3",
+"label": "Unholy Garrison (3)",
+"level": "3",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Spiritual Mote (evil)",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Unholy Templars",
+"specialCost": "200s, 2 Spiritual Rituals (evil), 10 Wood",
+"billets": 60,
+"toughness": "7",
+"creation": "+150s, +1 Spiritual Ritual (evil) from Garrison 2",
+"repair": "120s, 1 Spiritual Ritual (evil)",
+"notes": "Requires a Golden Keystone to build (not part of the creation cost)",
+"wiki": "bld-unholy-garrison-3",
+"choice": null,
+"page": 77
+},
+{
+"id": "bowyer-4",
+"name": "Bowyer 4",
+"label": "Bowyer (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 10
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 2
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Archers",
+"specialCost": "200s, 5 Steel, 10 Wood",
+"billets": 90,
+"toughness": "6",
+"creation": "+250s, +30 Timber from Bowyer",
+"repair": "120s, 5 Wood",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-bowyer-4",
+"choice": null,
+"page": 77
+},
+{
+"id": "pike-garrison-4",
+"name": "Pike Garrison 4",
+"label": "Pike Garrison (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Steel",
+"q": 1
+},
+{
+"r": "Wood",
+"q": 10
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Pikers",
+"specialCost": "200s, 5 Steel, 15 Wood",
+"billets": 90,
+"toughness": "8",
+"creation": "+250s, +30 Timber from Pike Garrison",
+"repair": "120s, 5 Wood",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-pike-garrison-4",
+"choice": null,
+"page": 77
+},
+{
+"id": "banneret-garrison-4",
+"name": "Banneret Garrison 4",
+"label": "Banneret Garrison (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Steel",
+"q": 10
+},
+{
+"r": "Wood",
+"q": 1
+},
+{
+"r": "Clothing",
+"q": 3
+},
+{
+"r": "Oil",
+"q": 2
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Knights",
+"specialCost": "200s, 15 Steel, 5 Wood",
+"billets": 90,
+"toughness": "9",
+"creation": "+250s, +15 Steel from Banneret Garrison",
+"repair": "240s, 5 Steel",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-banneret-garrison-4",
+"choice": null,
+"page": 78
+},
+{
+"id": "military-stables-4",
+"name": "Military Stables 4",
+"label": "Military Stables (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Food",
+"q": 15
+},
+{
+"r": "Steel",
+"q": 5
+},
+{
+"r": "Wood",
+"q": 1
+},
+{
+"r": "Clothing",
+"q": 2
+},
+{
+"r": "Oil",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Cavalry",
+"specialCost": "200s, 15 Steel, 5 Food, 5 Wood",
+"billets": 90,
+"toughness": "7",
+"creation": "+250s, +10 Steel, +10 Wood from Garrison 2 (as printed)",
+"repair": "250s, 5 Food",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-military-stables-4",
+"choice": null,
+"page": 78
+},
+{
+"id": "spell-garrison-4",
+"name": "Spell Garrison 4",
+"label": "Spell Garrison (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Magical Mote (any)",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Spellblades",
+"specialCost": "200s, 1 Magical Ritual, 5 Wood",
+"billets": 90,
+"toughness": "6",
+"creation": "+250s, +1 Magic Ritual from Garrison 2 (as printed)",
+"repair": "120s, 1 Magical Ritual",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-spell-garrison-4",
+"choice": null,
+"page": 78
+},
+{
+"id": "holy-garrison-4",
+"name": "Holy Garrison 4",
+"label": "Holy Garrison (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Spiritual Mote (goodly)",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Templars",
+"specialCost": "200s, 1 Spiritual Ritual (goodly), 10 Wood",
+"billets": 90,
+"toughness": "7",
+"creation": "+250s, +1 Spiritual Ritual (goodly) from Garrison 2 (as printed)",
+"repair": "120s, 1 Spiritual Ritual (goodly)",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-holy-garrison-4",
+"choice": null,
+"page": 78
+},
+{
+"id": "unholy-garrison-4",
+"name": "Unholy Garrison 4",
+"label": "Unholy Garrison (4)",
+"level": "4",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 80
+},
+{
+"r": "Wood",
+"q": 5
+},
+{
+"r": "Spiritual Mote (evil)",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "30 Unholy Templars",
+"specialCost": "200s, 1 Spiritual Ritual (evil), 10 Wood",
+"billets": 90,
+"toughness": "7",
+"creation": "+250s, +1 Spiritual Ritual (evil) from Garrison 2 (as printed)",
+"repair": "120s, 1 Spiritual Ritual (evil)",
+"notes": "Requires a Platinum Shard to build (not part of the creation cost)",
+"wiki": "bld-unholy-garrison-4",
+"choice": null,
+"page": 78
+},
+{
+"id": "tower-of-farsight",
+"name": "Tower of Farsight (2)",
+"label": "Tower of Farsight (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "White Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Reveal an area of the Wilderness (see special rules in Wilderness)",
+"specialCost": "40s, 1 White Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 White Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have White as a colour or are a White magical creature",
+"wiki": "bld-tower-of-farsight",
+"choice": null,
+"page": 79
+},
+{
+"id": "tower-of-darkness",
+"name": "Tower of Darkness (2)",
+"label": "Tower of Darkness (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Black Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Your party is not attacked for entering a monster's vision in the Wilderness until the next Main Turn upkeep"
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Black Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Black as a colour or are a Black magical creature",
+"wiki": "bld-tower-of-darkness",
+"choice": null,
+"page": 79
+},
+{
+"id": "tower-of-conflagration",
+"name": "Tower of Conflagration (2)",
+"label": "Tower of Conflagration (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Red Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Red Ritual Strike 3",
+"specialCost": "40s, 1 Red Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Red Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Red as a colour or are a Red magical creature",
+"wiki": "bld-tower-of-conflagration",
+"choice": null,
+"page": 79
+},
+{
+"id": "tower-of-teleportation",
+"name": "Tower of Teleportation (2)",
+"label": "Tower of Teleportation (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Blue Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Move up to 30 troops to another City or Siege instantly",
+"specialCost": "40s, 1 Blue Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Blue Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Blue as a colour or are a Blue magical creature",
+"wiki": "bld-tower-of-teleportation",
+"choice": null,
+"page": 79
+},
+{
+"id": "tower-of-stoneskin",
+"name": "Tower of Stoneskin (2)",
+"label": "Tower of Stoneskin (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Brown Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Other buildings in this base gain a point of Toughness until your next Main Turn"
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Brown Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Brown as a colour or are a Brown magical creature",
+"wiki": "bld-tower-of-stoneskin",
+"choice": null,
+"page": 79
+},
+{
+"id": "tower-of-twilight",
+"name": "Tower of Twilight (2)",
+"label": "Tower of Twilight (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Grey Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "1 Magical Mote of any chosen colour",
+"specialCost": "40s, 1 Grey Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Grey Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Grey as a colour or are a Grey magical creature",
+"wiki": "bld-tower-of-twilight",
+"choice": null,
+"page": 79
+},
+{
+"id": "tower-of-the-seas",
+"name": "Tower of the Seas (2)",
+"label": "Tower of the Seas (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Green Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"If your ship sinks in the Ocean Zone while you have this building in your base, this building is destroyed and you retain your ship's inventory"
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Green Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Green as a colour or are a Green magical creature",
+"wiki": "bld-tower-of-the-seas",
+"choice": null,
+"page": 80
+},
+{
+"id": "tower-of-honour",
+"name": "Tower of Honour (2)",
+"label": "Tower of Honour (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Ivory Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "You gain the Troop Leader boon until the next Quarter. If you already have this boon, the bonuses stack",
+"specialCost": "40s, 1 Ivory Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Ivory Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Ivory as a colour or are an Ivory magical creature",
+"wiki": "bld-tower-of-honour",
+"choice": null,
+"page": 80
+},
+{
+"id": "tower-of-curiosity",
+"name": "Tower of Curiosity (2)",
+"label": "Tower of Curiosity (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Silver Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Generates a rumour"
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Silver Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Silver as a colour or are a Silver magical creature",
+"wiki": "bld-tower-of-curiosity",
+"choice": null,
+"page": 80
+},
+{
+"id": "tower-of-spellshielding",
+"name": "Tower of Spellshielding (2)",
+"label": "Tower of Spellshielding (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Ebony Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "Your troops gain a Spellshield",
+"specialCost": "40s, 1 Ebony Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Ebony Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Ebony as a colour or are an Ebony magical creature",
+"wiki": "bld-tower-of-spellshielding",
+"choice": null,
+"page": 80
+},
+{
+"id": "tower-of-hope",
+"name": "Tower of Hope (2)",
+"label": "Tower of Hope (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Gold Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Your troops gain +0/+1 until the next Main Turn upkeep"
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Gold Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Gold as a colour or are a Gold magical creature",
+"wiki": "bld-tower-of-hope",
+"choice": null,
+"page": 80
+},
+{
+"id": "tower-of-obedience",
+"name": "Tower of Obedience (2)",
+"label": "Tower of Obedience (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Silver Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [],
+"special": "You enlist the services of a sellsword available to you from the Hiring Hall for free for the next quarter",
+"specialCost": "40s, 1 Bronze Magical Ritual",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Bronze Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Bronze as a colour or are a Bronze magical creature. Upkeep as printed (1 Silver Magical Mote); the rulebook also lists \"Output: 40s, 1 Bronze Magical Mote\".",
+"wiki": "bld-tower-of-obedience",
+"choice": null,
+"page": 80
+},
+{
+"id": "tower-of-renewing-life",
+"name": "Tower of Renewing Life (2)",
+"label": "Tower of Renewing Life (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Jade Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Your troops ignore the first point of wear they would receive until the next Main Turn upkeep"
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Jade Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Jade as a colour or are a Jade magical creature",
+"wiki": "bld-tower-of-renewing-life",
+"choice": null,
+"page": 81
+},
+{
+"id": "tower-of-crumbling-bones",
+"name": "Tower of Crumbling Bones (2)",
+"label": "Tower of Crumbling Bones (2)",
+"level": "R",
+"squares": 1,
+"upkeep": [
+{
+"r": "Signets",
+"q": 40
+},
+{
+"r": "Onyx Magical Mote",
+"q": 1
+}
+],
+"output": [],
+"effects": [
+"Troops in the enemy Combat Queue are at -1/-0 until the next Main Turn upkeep. This only applies to Combat Queues you are in."
+],
+"special": "",
+"specialCost": "",
+"billets": 0,
+"toughness": "4",
+"creation": "+100s, +1 Onyx Magical Ritual from Wizard Tower",
+"repair": "80s",
+"notes": "Restricted: You have Onyx as a colour or are an Onyx magical creature",
+"wiki": "bld-tower-of-crumbling-bones",
+"choice": null,
+"page": 81
+}
+]
+}

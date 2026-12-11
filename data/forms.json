@@ -1,0 +1,822 @@
+{
+ "character": {
+  "title": "Cities and Wilds Character Submission Form",
+  "template": "character.docx",
+  "blank": "Cities-and-Wilds-Character-Form.docx",
+  "filename": "CW-Character-Form",
+  "fields": [
+   {
+    "name": "start_type",
+    "label": "Start Type",
+    "type": "select",
+    "options": [
+     "Regular",
+     "Boosted"
+    ],
+    "required": true,
+    "help": "A boosted start gives 130 starting resource points instead of 90."
+   },
+   {
+    "name": "name",
+    "label": "Name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "help": "Your real (player) name.",
+    "autocomplete": "name"
+   },
+   {
+    "name": "character",
+    "label": "Character",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "help": "Your Labyrinthe character’s name."
+   },
+   {
+    "name": "class_race",
+    "label": "Class(es) and Race(s)",
+    "type": "text",
+    "required": true,
+    "max": 150
+   },
+   {
+    "name": "archetype",
+    "label": "Chosen Archetype",
+    "type": "select",
+    "options": [
+     "Animal Tender",
+     "Assassin's Eye",
+     "Cartographer",
+     "Champion of Faith",
+     "Dominator",
+     "Draconic Ritualist",
+     "Dreamer",
+     "Foresight",
+     "Grove Tender",
+     "Hardened",
+     "Herbalist",
+     "High Roller",
+     "Immolator",
+     "Ivory Stalwart",
+     "Luck-touched",
+     "Mason",
+     "Monster Slayer",
+     "Necromancer",
+     "Noble Influencer",
+     "Outlander",
+     "Pebble Master",
+     "Psychic Killer",
+     "Ritual Striker",
+     "Ritualist of Faith",
+     "Rumour Monger",
+     "Servant of the Great Dragons",
+     "Sirac's Shielding",
+     "Smith",
+     "Spirit Render",
+     "Stealthy",
+     "Survivor",
+     "Telekinetic",
+     "The Stone Right Hand",
+     "Sword Legend",
+     "Tree Herder",
+     "Troop Leader",
+     "Other (applied for via CW application)"
+    ],
+    "required": true,
+    "wiki": "archetypes"
+   },
+   {
+    "name": "archetype_prereq",
+    "label": "How your character has the prerequisites",
+    "type": "textarea",
+    "rows": 3,
+    "required": true,
+    "max": 600,
+    "help": "Explain how your character meets the archetype’s prerequisite."
+   },
+   {
+    "name": "starting_city",
+    "label": "Starting City",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "help": "The city or Community your base will be in.",
+    "wiki": "your-character"
+   },
+   {
+    "name": "cc_cards",
+    "label": "CC cards handed in",
+    "type": "textarea",
+    "rows": 2,
+    "max": 600,
+    "help": "Any Yellow Card CCs or contracts you are handing in (see Appendix 1).",
+    "wiki": "yellow-card-ccs"
+   },
+   {
+    "name": "positions",
+    "label": "Positions of Power",
+    "type": "textarea",
+    "rows": 3,
+    "max": 1000,
+    "help": "Include any non-published positions that you think are relevant.",
+    "wiki": "positions-of-power"
+   },
+   {
+    "name": "history",
+    "label": "Brief summary of your character’s history in downtime or non-larp settings",
+    "type": "textarea",
+    "rows": 8,
+    "required": true,
+    "max": 4000
+   },
+   {
+    "name": "goals",
+    "label": "Goals for your character in Cities and Wilds, or stories you’d like to explore with them",
+    "type": "textarea",
+    "rows": 6,
+    "required": true,
+    "max": 3000
+   }
+  ]
+ },
+ "resources": {
+  "title": "Cities and Wilds Starting Resource Form",
+  "template": "resources.docx",
+  "blank": "Cities-and-Wilds-Starting-Resource-Form.docx",
+  "filename": "CW-Starting-Resources",
+  "fields": [
+   {
+    "name": "name",
+    "label": "Name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "autocomplete": "name"
+   },
+   {
+    "name": "character",
+    "label": "Character",
+    "type": "text",
+    "required": true,
+    "max": 80
+   },
+   {
+    "name": "start",
+    "label": "Regular/Boost",
+    "type": "select",
+    "options": [
+     "Regular",
+     "Boost"
+    ],
+    "required": true,
+    "help": "Regular = 90 point buy, Boost = 130 point buy."
+   },
+   {
+    "name": "method",
+    "label": "Allocation method",
+    "type": "radio",
+    "options": [
+     "Point Buy",
+     "Rolled"
+    ],
+    "required": true,
+    "default": "Point Buy",
+    "help": "Choose before rolling: a fixed point buy, or the rolled total from your dice."
+   },
+   {
+    "name": "roll_1",
+    "label": "Roll 1",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "roll_2",
+    "label": "Roll 2",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "roll_3",
+    "label": "Roll 3",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "roll_4",
+    "label": "Roll 4",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "roll_5",
+    "label": "Roll 5",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "roll_6",
+    "label": "Roll 6",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "roll_7",
+    "label": "Roll 7",
+    "type": "number",
+    "min": 0,
+    "max": 30,
+    "group": "rolls"
+   },
+   {
+    "name": "total_points",
+    "label": "Total Resource Points (rolled)",
+    "type": "number",
+    "min": 0,
+    "max": 500,
+    "group": "rolls"
+   },
+   {
+    "name": "res_wood",
+    "label": "Wood",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Common",
+    "tierRate": "3 per point spent",
+    "yieldQty": 3,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_unworked_stone",
+    "label": "Unworked Stone",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Common",
+    "tierRate": "3 per point spent",
+    "yieldQty": 3,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_ore",
+    "label": "Ore",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Uncommon",
+    "tierRate": "2 per point spent",
+    "yieldQty": 2,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_wool",
+    "label": "Wool",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Uncommon",
+    "tierRate": "2 per point spent",
+    "yieldQty": 2,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_oil",
+    "label": "Oil",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Uncommon",
+    "tierRate": "2 per point spent",
+    "yieldQty": 2,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_timber",
+    "label": "Timber",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Uncommon",
+    "tierRate": "2 per point spent",
+    "yieldQty": 2,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_wastage",
+    "label": "Wastage",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Uncommon",
+    "tierRate": "2 per point spent",
+    "yieldQty": 2,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_worked_stone",
+    "label": "Worked Stone",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 1,
+    "tier": "Uncommon",
+    "tierRate": "2 per point spent",
+    "yieldQty": 2,
+    "cost": 1,
+    "group": "spend"
+   },
+   {
+    "name": "res_paper",
+    "label": "Paper",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 2,
+    "tier": "Rare",
+    "tierRate": "1 per 2 points spent",
+    "yieldQty": 1,
+    "cost": 2,
+    "group": "spend"
+   },
+   {
+    "name": "res_steel",
+    "label": "Steel",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 2,
+    "tier": "Rare",
+    "tierRate": "1 per 2 points spent",
+    "yieldQty": 1,
+    "cost": 2,
+    "group": "spend"
+   },
+   {
+    "name": "res_tamarisk",
+    "label": "Tamarisk",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 2,
+    "tier": "Rare",
+    "tierRate": "1 per 2 points spent",
+    "yieldQty": 1,
+    "cost": 2,
+    "group": "spend"
+   },
+   {
+    "name": "res_inspiration",
+    "label": "Inspiration",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 3,
+    "tier": "Elite",
+    "tierRate": "1 per 3 points spent",
+    "yieldQty": 1,
+    "cost": 3,
+    "group": "spend"
+   },
+   {
+    "name": "res_herbal_curative",
+    "label": "Herbal Curative",
+    "type": "number",
+    "min": 0,
+    "max": 130,
+    "step": 3,
+    "tier": "Elite",
+    "tierRate": "1 per 3 points spent",
+    "yieldQty": 1,
+    "cost": 3,
+    "group": "spend"
+   }
+  ],
+  "budgets": {
+   "Regular": 90,
+   "Boost": 130
+  },
+  "tiers": [
+   {
+    "tier": "Common",
+    "rate": "3 per point spent"
+   },
+   {
+    "tier": "Uncommon",
+    "rate": "2 per point spent"
+   },
+   {
+    "tier": "Rare",
+    "rate": "1 per 2 points spent"
+   },
+   {
+    "tier": "Elite",
+    "rate": "1 per 3 points spent"
+   }
+  ]
+ },
+ "turn": {
+  "title": "Cities & Wilds Turn Submission",
+  "template": "turn.docx",
+  "blank": "C-W-Turn-Submission-v1.2.docx",
+  "filename": "CW-Turn-Submission",
+  "fields": [
+   {
+    "name": "q",
+    "label": "Quarter (Q)",
+    "type": "number",
+    "min": 1,
+    "max": 4,
+    "required": true,
+    "default": 4,
+    "group": "head"
+   },
+   {
+    "name": "m",
+    "label": "Month (M)",
+    "type": "number",
+    "min": 1,
+    "max": 3,
+    "required": true,
+    "default": 2,
+    "group": "head"
+   },
+   {
+    "name": "date",
+    "label": "Date",
+    "type": "date",
+    "required": true,
+    "group": "head"
+   },
+   {
+    "name": "player",
+    "label": "Player Name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "autocomplete": "name"
+   },
+   {
+    "name": "character",
+    "label": "Character Name",
+    "type": "text",
+    "required": true,
+    "max": 80
+   },
+   {
+    "name": "city",
+    "label": "City / Community",
+    "type": "text",
+    "required": true,
+    "max": 80
+   },
+   {
+    "name": "corrections",
+    "label": "Corrections",
+    "type": "list",
+    "min_items": 2,
+    "max_items": 15,
+    "max": 300,
+    "help": "Please enter any corrections or issues from the last return."
+   },
+   {
+    "name": "cashed_in",
+    "label": "Cashed In",
+    "type": "list",
+    "min_items": 2,
+    "max_items": 15,
+    "max": 300,
+    "help": "Enter here any phys reps, Grulls, or other items cashed in at the desk."
+   },
+   {
+    "name": "free_actions",
+    "label": "Free Actions",
+    "type": "list",
+    "min_items": 4,
+    "max_items": 25,
+    "max": 300,
+    "help": "Inc. Salaries, relevant Archetypes such as High Roller.",
+    "wiki": "action-reference"
+   },
+   {
+    "name": "position_action",
+    "label": "Position Action",
+    "type": "list",
+    "min_items": 1,
+    "max_items": 5,
+    "max": 300,
+    "help": "Such as Senator, Governor or other city position action.",
+    "wiki": "city-council-members"
+   },
+   {
+    "name": "action_1",
+    "label": "Turn Action 1",
+    "type": "textarea",
+    "rows": 2,
+    "max": 500,
+    "group": "actions",
+    "required": true
+   },
+   {
+    "name": "mod_1",
+    "label": "Modifier (archetype) 1",
+    "type": "text",
+    "max": 80,
+    "group": "actions"
+   },
+   {
+    "name": "action_2",
+    "label": "Turn Action 2",
+    "type": "textarea",
+    "rows": 2,
+    "max": 500,
+    "group": "actions",
+    "required": false
+   },
+   {
+    "name": "mod_2",
+    "label": "Modifier (archetype) 2",
+    "type": "text",
+    "max": 80,
+    "group": "actions"
+   },
+   {
+    "name": "action_3",
+    "label": "Turn Action 3",
+    "type": "textarea",
+    "rows": 2,
+    "max": 500,
+    "group": "actions",
+    "required": false
+   },
+   {
+    "name": "mod_3",
+    "label": "Modifier (archetype) 3",
+    "type": "text",
+    "max": 80,
+    "group": "actions"
+   },
+   {
+    "name": "action_4",
+    "label": "Turn Action 4",
+    "type": "textarea",
+    "rows": 2,
+    "max": 500,
+    "group": "actions",
+    "required": false
+   },
+   {
+    "name": "mod_4",
+    "label": "Modifier (archetype) 4",
+    "type": "text",
+    "max": 80,
+    "group": "actions"
+   },
+   {
+    "name": "action_5",
+    "label": "Turn Action 5",
+    "type": "textarea",
+    "rows": 2,
+    "max": 500,
+    "group": "actions",
+    "required": false
+   },
+   {
+    "name": "mod_5",
+    "label": "Modifier (archetype) 5",
+    "type": "text",
+    "max": 80,
+    "group": "actions"
+   },
+   {
+    "name": "action_6",
+    "label": "Turn Action 6",
+    "type": "textarea",
+    "rows": 2,
+    "max": 500,
+    "group": "actions",
+    "required": false
+   },
+   {
+    "name": "mod_6",
+    "label": "Modifier (archetype) 6",
+    "type": "text",
+    "max": 80,
+    "group": "actions"
+   },
+   {
+    "name": "notes",
+    "label": "Notes",
+    "type": "list",
+    "min_items": 4,
+    "max_items": 20,
+    "max": 400,
+    "help": "Any relevant further information or actions."
+   }
+  ]
+ },
+ "nonstandard": {
+  "title": "City & Wilds – Non-Standard Application",
+  "template": "nonstandard.docx",
+  "blank": "Blank-CandW-Application.docx",
+  "filename": "CW-Non-Standard-Application",
+  "fields": [
+   {
+    "name": "player",
+    "label": "Player Name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "autocomplete": "name"
+   },
+   {
+    "name": "character",
+    "label": "Char Name",
+    "type": "text",
+    "required": true,
+    "max": 80
+   },
+   {
+    "name": "classes",
+    "label": "Class(es)",
+    "type": "text",
+    "max": 80
+   },
+   {
+    "name": "race",
+    "label": "Race",
+    "type": "text",
+    "max": 80
+   },
+   {
+    "name": "alignment",
+    "label": "Alignment",
+    "type": "text",
+    "max": 80
+   },
+   {
+    "name": "powers",
+    "label": "Power/Colours/Spheres",
+    "type": "text",
+    "max": 80
+   },
+   {
+    "name": "archetypes",
+    "label": "Archetype(s)",
+    "type": "text",
+    "max": 80,
+    "wiki": "archetypes"
+   },
+   {
+    "name": "bases",
+    "label": "Bases(es)",
+    "type": "text",
+    "max": 80,
+    "wiki": "bases-and-buildings"
+   },
+   {
+    "name": "positions",
+    "label": "Position(s) of Power",
+    "type": "text",
+    "max": 80,
+    "wiki": "positions-of-power"
+   },
+   {
+    "name": "notes",
+    "label": "Notes:",
+    "type": "textarea",
+    "rows": 3,
+    "max": 200,
+    "help": "Optional. Leave blank to leave the Notes section out of your document."
+   },
+   {
+    "name": "option",
+    "label": "What are you applying for?",
+    "type": "choice",
+    "options": [
+     "2 x Non-Standard Buildings",
+     "3 levels of a single Non-Standard building",
+     "A 15 line page of archetype/special outputs for existing buildings"
+    ],
+    "icons": [
+     "castle",
+     "tower",
+     "mask"
+    ],
+    "required": true
+   },
+   {
+    "name": "b1_name",
+    "label": "Building 1 Name",
+    "type": "text",
+    "max": 80,
+    "required": true,
+    "when": [
+     "option",
+     "2 x Non-Standard Buildings"
+    ]
+   },
+   {
+    "name": "b1_desc",
+    "label": "Building 1 Description",
+    "type": "textarea",
+    "rows": 4,
+    "max": 300,
+    "required": true,
+    "when": [
+     "option",
+     "2 x Non-Standard Buildings"
+    ]
+   },
+   {
+    "name": "b2_name",
+    "label": "Building 2 Name",
+    "type": "text",
+    "max": 80,
+    "required": true,
+    "when": [
+     "option",
+     "2 x Non-Standard Buildings"
+    ]
+   },
+   {
+    "name": "b2_desc",
+    "label": "Building 2 Description",
+    "type": "textarea",
+    "rows": 4,
+    "max": 300,
+    "required": true,
+    "when": [
+     "option",
+     "2 x Non-Standard Buildings"
+    ]
+   },
+   {
+    "name": "lv_name",
+    "label": "Building(s) Name",
+    "type": "text",
+    "max": 80,
+    "required": true,
+    "when": [
+     "option",
+     "3 levels of a single Non-Standard building"
+    ]
+   },
+   {
+    "name": "lv_desc",
+    "label": "Building(s) Description",
+    "type": "textarea",
+    "rows": 6,
+    "max": 500,
+    "required": true,
+    "when": [
+     "option",
+     "3 levels of a single Non-Standard building"
+    ]
+   },
+   {
+    "name": "arch_desc",
+    "label": "Describe your archetype/special output",
+    "type": "textarea",
+    "rows": 8,
+    "max": 1000,
+    "required": true,
+    "when": [
+     "option",
+     "A 15 line page of archetype/special outputs for existing buildings"
+    ]
+   }
+  ],
+  "options": [
+   "2 x Non-Standard Buildings",
+   "3 levels of a single Non-Standard building",
+   "A 15 line page of archetype/special outputs for existing buildings"
+  ]
+ }
+}

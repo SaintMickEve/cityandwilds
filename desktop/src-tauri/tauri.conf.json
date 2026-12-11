@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "City and Wilds Info",
+  "version": "1.9.6",
+  "identifier": "info.cityandwilds.desktop",
+  "build": {
+    "beforeDevCommand": "npm run build:web",
+    "beforeBuildCommand": "npm run build:web",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "City and Wilds Info",
+        "width": 1280,
+        "height": 900,
+        "minWidth": 400,
+        "minHeight": 500,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; form-action 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "City and Wilds Info",
+    "copyright": "A fan site based on the Labyrinthe City and Wilds Game. All game content copyright Labyrinthe (labyrinthe.co.uk).",
+    "category": "Utility",
+    "shortDescription": "City and Wilds Info",
+    "longDescription": "A fan-made companion to the Labyrinthe City and Wilds Game: rules wiki, start-up and turn forms, character sheet guide, base calculator, and guides to the Wilds and the Ocean.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

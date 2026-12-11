@@ -15,7 +15,7 @@ header('Content-Type: text/html; charset=utf-8');
 header('Cache-Control: no-cache, no-store, must-revalidate');
 header('Pragma: no-cache');
 header('Expires: 0');
-$v = '1.9.5';
+$v = '1.9.6';
 $e = static fn(string $s): string => htmlspecialchars($s, ENT_QUOTES | ENT_HTML5, 'UTF-8');
 ?><!doctype html>
 <html lang="en-GB">

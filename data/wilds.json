@@ -1,0 +1,873 @@
+{
+"maps": [
+{
+"id": "basic",
+"title": "Example 3×3 Wilds map (vision 3)",
+"src": "assets/img/wilds-basic.jpg",
+"w": 672,
+"h": 328,
+"rows": 3,
+"cols": 3,
+"hotspots": [
+{
+"id": "basic-a1",
+"ref": "A1",
+"type": "orcs3",
+"title": "Orc Thug (1) ×3 (monster)",
+"text": "A hostile monster: three Orc Thugs, each level 1 (the number in brackets is the level). Monsters have a vision range shown on your status page. Entering it means they attack you in the next hostile action phase. Use <strong>Attack</strong> to send your party against them, or <strong>Investigate</strong> first to learn their power and toughness.",
+"turn": "Attack A1 (Orc Thug ×3)",
+"links": [
+"wilderness-actions",
+"troops-and-combat",
+"party"
+],
+"rect": [
+1.19,
+3.96,
+32.74,
+25.91
+]
+},
+{
+"id": "basic-a2",
+"ref": "A2",
+"type": "metal",
+"title": "Metal Vein (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of what it holds. A metal vein is a source of metal ore, which a Forge turns into Steel. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather A2 (Metal Vein)",
+"links": [
+"wilderness-actions",
+"bld-forge"
+],
+"rect": [
+33.93,
+3.96,
+32.59,
+25.91
+]
+},
+{
+"id": "basic-a3",
+"ref": "A3",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage A3",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+66.52,
+3.96,
+32.74,
+25.91
+]
+},
+{
+"id": "basic-b1",
+"ref": "B1",
+"type": "metal",
+"title": "Metal Vein (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of what it holds. A metal vein is a source of metal ore, which a Forge turns into Steel. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather B1 (Metal Vein)",
+"links": [
+"wilderness-actions",
+"bld-forge"
+],
+"rect": [
+1.19,
+38.11,
+32.74,
+25.91
+]
+},
+{
+"id": "basic-b2",
+"ref": "B2",
+"type": "ghoul",
+"title": "Tree Ghoul (4) (monster)",
+"text": "A hostile level 4 monster, far more dangerous than a level 1 Orc Thug. Check your party before you <strong>Attack</strong> it, and <strong>Investigate</strong> it first to learn its power and toughness. If it is too strong for now, <strong>Chart</strong> the square and come back later with the Follow action. It sits at the centre of this map, next to both Metal Veins and the Trees, so working those squares may bring you into its vision range.",
+"turn": "Investigate B2 (Tree Ghoul), then Attack B2 if your party is strong enough",
+"links": [
+"troops-and-combat",
+"wilderness-actions",
+"combat-examples"
+],
+"rect": [
+33.93,
+38.11,
+32.59,
+25.91
+]
+},
+{
+"id": "basic-b3",
+"ref": "B3",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather B3 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+66.52,
+38.11,
+32.74,
+25.91
+]
+},
+{
+"id": "basic-c1",
+"ref": "C1",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage C1",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+1.19,
+72.26,
+32.74,
+25.91
+]
+},
+{
+"id": "basic-c2",
+"ref": "C2",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather C2 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+33.93,
+72.26,
+32.59,
+25.91
+]
+},
+{
+"id": "basic-c3",
+"ref": "C3",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather C3 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+66.52,
+72.26,
+32.74,
+25.91
+]
+}
+]
+},
+{
+"id": "full",
+"title": "Example 6×6 Wilds map (vision 6)",
+"src": "assets/img/wilds-full.jpg",
+"w": 1387,
+"h": 1011,
+"rows": 6,
+"cols": 6,
+"hotspots": [
+{
+"id": "full-columns",
+"ref": "1–6",
+"type": "head",
+"title": "Columns are numbered",
+"text": "Each column has a number, 1 to 6 on a vision 6 map. The number is the second half of a square reference: C<strong>4</strong> is in column 4.",
+"turn": "Investigate C4 = row C, column 4",
+"links": [
+"vision"
+],
+"rect": [
+4.54,
+0.4,
+95.24,
+6.53
+]
+},
+{
+"id": "full-rows",
+"ref": "A–F",
+"type": "head",
+"title": "Rows are lettered",
+"text": "Each row has a letter, A to F on a vision 6 map. The letter is the first half of a square reference: <strong>C</strong>4 is in row C.",
+"turn": "Gather E1 = row E, column 1",
+"links": [
+"vision"
+],
+"rect": [
+0.3,
+7.02,
+4.18,
+92.78
+]
+},
+{
+"id": "full-a1",
+"ref": "A1",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather A1 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+4.54,
+7.02,
+15.79,
+15.43
+]
+},
+{
+"id": "full-a2",
+"ref": "A2",
+"type": "orc",
+"title": "Orc Thug (1) (monster)",
+"text": "A hostile monster shown in red: a single level 1 Orc Thug. Stay out of its vision range or it will attack you in the next hostile action phase. <strong>Investigate</strong> reveals its power and toughness; <strong>Attack</strong> sends your party to fight it. Monsters shown in red with a name and level are ones you can see clearly.",
+"turn": "Attack A2 (Orc Thug)",
+"links": [
+"wilderness-actions",
+"troops-and-combat",
+"combat-queue"
+],
+"rect": [
+20.33,
+7.02,
+15.86,
+15.43
+]
+},
+{
+"id": "full-a3",
+"ref": "A3",
+"type": "mystmon",
+"title": "Monster (mystery)",
+"text": "A creature marked as a <strong>mystery</strong>: you can’t yet tell what it is. <strong>Investigate</strong> shows whether a mystery monster is hostile. Not every creature is hostile: friendly ones are often merchants you can <strong>Trade</strong> with.",
+"turn": "Investigate A3 (Monster)",
+"links": [
+"wilderness-actions",
+"arch-servant-of-the-great-dragons"
+],
+"rect": [
+36.19,
+7.02,
+15.93,
+15.43
+]
+},
+{
+"id": "full-a4",
+"ref": "A4",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather A4 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+52.13,
+7.02,
+15.86,
+15.43
+]
+},
+{
+"id": "full-a5",
+"ref": "A5",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather A5 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+67.99,
+7.02,
+15.93,
+15.43
+]
+},
+{
+"id": "full-a6",
+"ref": "A6",
+"type": "well",
+"title": "Wishing Well (mystery)",
+"text": "A <strong>mystery</strong> square. Mysteries can be investigated with the <strong>Investigate</strong> action. They may yield mystical rewards, or be traps set by pesky fae to lure travellers to their doom. Investigate at your own risk.",
+"turn": "Investigate A6 (Wishing Well)",
+"links": [
+"wilderness-actions"
+],
+"rect": [
+83.92,
+7.02,
+15.86,
+15.43
+]
+},
+{
+"id": "full-b1",
+"ref": "B1",
+"type": "mystmon",
+"title": "Monster (mystery)",
+"text": "A creature marked as a <strong>mystery</strong>: you can’t yet tell what it is. <strong>Investigate</strong> shows whether a mystery monster is hostile. Not every creature is hostile: friendly ones are often merchants you can <strong>Trade</strong> with.",
+"turn": "Investigate B1 (Monster)",
+"links": [
+"wilderness-actions",
+"arch-servant-of-the-great-dragons"
+],
+"rect": [
+4.54,
+22.45,
+15.79,
+15.53
+]
+},
+{
+"id": "full-b2",
+"ref": "B2",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather B2 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+20.33,
+22.45,
+15.86,
+15.53
+]
+},
+{
+"id": "full-b3",
+"ref": "B3",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage B3",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+36.19,
+22.45,
+15.93,
+15.53
+]
+},
+{
+"id": "full-b4",
+"ref": "B4",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather B4 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+52.13,
+22.45,
+15.86,
+15.53
+]
+},
+{
+"id": "full-b5",
+"ref": "B5",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather B5 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+67.99,
+22.45,
+15.93,
+15.53
+]
+},
+{
+"id": "full-b6",
+"ref": "B6",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage B6",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+83.92,
+22.45,
+15.86,
+15.53
+]
+},
+{
+"id": "full-c1",
+"ref": "C1",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather C1 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+4.54,
+37.98,
+15.79,
+15.43
+]
+},
+{
+"id": "full-c2",
+"ref": "C2",
+"type": "mystmon",
+"title": "Monster (mystery)",
+"text": "A creature marked as a <strong>mystery</strong>: you can’t yet tell what it is. <strong>Investigate</strong> shows whether a mystery monster is hostile. Not every creature is hostile: friendly ones are often merchants you can <strong>Trade</strong> with.",
+"turn": "Investigate C2 (Monster)",
+"links": [
+"wilderness-actions",
+"arch-servant-of-the-great-dragons"
+],
+"rect": [
+20.33,
+37.98,
+15.86,
+15.43
+]
+},
+{
+"id": "full-c3",
+"ref": "C3",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather C3 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+36.19,
+37.98,
+15.93,
+15.43
+]
+},
+{
+"id": "full-c4",
+"ref": "C4",
+"type": "well",
+"title": "Wishing Well (mystery)",
+"text": "A <strong>mystery</strong> square. Mysteries can be investigated with the <strong>Investigate</strong> action. They may yield mystical rewards, or be traps set by pesky fae to lure travellers to their doom. Investigate at your own risk. This example shows two Wishing Wells (A6 and C4). Investigating C4 would also make C4 the centre of your map next turn.",
+"turn": "Investigate C4 (Wishing Well)",
+"links": [
+"wilderness-actions"
+],
+"rect": [
+52.13,
+37.98,
+15.86,
+15.43
+]
+},
+{
+"id": "full-c5",
+"ref": "C5",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage C5",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+67.99,
+37.98,
+15.93,
+15.43
+]
+},
+{
+"id": "full-c6",
+"ref": "C6",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage C6",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+83.92,
+37.98,
+15.86,
+15.43
+]
+},
+{
+"id": "full-d1",
+"ref": "D1",
+"type": "ghoul",
+"title": "Tree Ghoul (4) (monster)",
+"text": "A hostile level 4 monster, far more dangerous than a level 1 Orc Thug. Check your party before you <strong>Attack</strong> it, and <strong>Investigate</strong> it first to learn its power and toughness. If it is too strong for now, <strong>Chart</strong> the square and come back later with the Follow action. Gathering the Trees at C1 or the Stone at E1 next to it may bring you into its vision range.",
+"turn": "Investigate D1 (Tree Ghoul), then Attack D1 if your party is strong enough",
+"links": [
+"troops-and-combat",
+"wilderness-actions",
+"combat-examples"
+],
+"rect": [
+4.54,
+53.41,
+15.79,
+15.53
+]
+},
+{
+"id": "full-d2",
+"ref": "D2",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage D2",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+20.33,
+53.41,
+15.86,
+15.53
+]
+},
+{
+"id": "full-d3",
+"ref": "D3",
+"type": "mystmon",
+"title": "Monster (mystery)",
+"text": "A creature marked as a <strong>mystery</strong>: you can’t yet tell what it is. <strong>Investigate</strong> shows whether a mystery monster is hostile. Not every creature is hostile: friendly ones are often merchants you can <strong>Trade</strong> with.",
+"turn": "Investigate D3 (Monster)",
+"links": [
+"wilderness-actions",
+"arch-servant-of-the-great-dragons"
+],
+"rect": [
+36.19,
+53.41,
+15.93,
+15.53
+]
+},
+{
+"id": "full-d4",
+"ref": "D4",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage D4",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+52.13,
+53.41,
+15.86,
+15.53
+]
+},
+{
+"id": "full-d5",
+"ref": "D5",
+"type": "mystmon",
+"title": "Monster (mystery)",
+"text": "A creature marked as a <strong>mystery</strong>: you can’t yet tell what it is. <strong>Investigate</strong> shows whether a mystery monster is hostile. Not every creature is hostile: friendly ones are often merchants you can <strong>Trade</strong> with.",
+"turn": "Investigate D5 (Monster)",
+"links": [
+"wilderness-actions",
+"arch-servant-of-the-great-dragons"
+],
+"rect": [
+67.99,
+53.41,
+15.93,
+15.53
+]
+},
+{
+"id": "full-d6",
+"ref": "D6",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage D6",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+83.92,
+53.41,
+15.86,
+15.53
+]
+},
+{
+"id": "full-e1",
+"ref": "E1",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather E1 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+4.54,
+68.94,
+15.79,
+15.43
+]
+},
+{
+"id": "full-e2",
+"ref": "E2",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage E2",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+20.33,
+68.94,
+15.86,
+15.43
+]
+},
+{
+"id": "full-e3",
+"ref": "E3",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage E3",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+36.19,
+68.94,
+15.93,
+15.43
+]
+},
+{
+"id": "full-e4",
+"ref": "E4",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather E4 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+52.13,
+68.94,
+15.86,
+15.43
+]
+},
+{
+"id": "full-e5",
+"ref": "E5",
+"type": "orc",
+"title": "Orc Thug (1) (monster)",
+"text": "A hostile monster shown in red: a single level 1 Orc Thug. Stay out of its vision range or it will attack you in the next hostile action phase. <strong>Investigate</strong> reveals its power and toughness; <strong>Attack</strong> sends your party to fight it.",
+"turn": "Attack E5 (Orc Thug)",
+"links": [
+"wilderness-actions",
+"troops-and-combat",
+"combat-queue"
+],
+"rect": [
+67.99,
+68.94,
+15.93,
+15.43
+]
+},
+{
+"id": "full-e6",
+"ref": "E6",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage E6",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+83.92,
+68.94,
+15.86,
+15.43
+]
+},
+{
+"id": "full-f1",
+"ref": "F1",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage F1",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+4.54,
+84.37,
+15.79,
+15.43
+]
+},
+{
+"id": "full-f2",
+"ref": "F2",
+"type": "stone",
+"title": "Stone (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Unworked Stone, which a Stone Masonry turns into Worked Stone. Hidden enemies or traps can reduce the yield. Each square can be gathered once per turn.",
+"turn": "Gather F2 (Stone)",
+"links": [
+"wilderness-actions",
+"bld-stone-masonry"
+],
+"rect": [
+20.33,
+84.37,
+15.86,
+15.43
+]
+},
+{
+"id": "full-f3",
+"ref": "F3",
+"type": "trees",
+"title": "Trees (resource)",
+"text": "A resource square. Use the <strong>Gather</strong> action for a large amount of its resource: Wood from trees. A hidden enemy may attack you, or a trap may trigger, which can reduce how much you gather. Each square can be gathered once per turn.",
+"turn": "Gather F3 (Trees)",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+36.19,
+84.37,
+15.93,
+15.43
+]
+},
+{
+"id": "full-f4",
+"ref": "F4",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage F4",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+52.13,
+84.37,
+15.86,
+15.43
+]
+},
+{
+"id": "full-f5",
+"ref": "F5",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage F5",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+67.99,
+84.37,
+15.93,
+15.43
+]
+},
+{
+"id": "full-f6",
+"ref": "F6",
+"type": "empty",
+"title": "Empty",
+"text": "Nothing is shown here. Use the <strong>Forage</strong> action on an empty square for a small amount of basic materials, such as Wood or Unworked Stone, which arrive in your inventory next turn. Normally an unoccupied square can only be foraged once.",
+"turn": "Forage F6",
+"links": [
+"wilderness-actions",
+"resources"
+],
+"rect": [
+83.92,
+84.37,
+15.86,
+15.43
+]
+}
+]
+}
+]
+}

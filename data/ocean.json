@@ -1,0 +1,303 @@
+{
+"maps": [
+{
+"id": "ocean",
+"title": "Example Ocean map",
+"src": "assets/img/ocean-map.jpg",
+"w": 642,
+"h": 687,
+"hotspots": [
+{
+"id": "ocean-q1",
+"ref": "1",
+"type": "ocean",
+"title": "Quadrant 1 – Empty",
+"rect": [
+9.81,
+3.93,
+29.44,
+22.13
+],
+"text": "Your Ocean map is four quadrants with your ship in the centre. Quadrant 1 is always front-left of your prow. This one is empty: nothing to fight, but you can still <strong>Fish</strong> it for a small amount of food, or <strong>Dredge</strong> it for treasure (one roll on the treasure table). Each quadrant can be fished once and dredged once.",
+"turn": "Fish 1",
+"links": [
+"ocean",
+"ocean-actions"
+]
+},
+{
+"id": "ocean-q2-whale",
+"ref": "2",
+"type": "ocean",
+"title": "Quadrant 2 – Monster: Whale (1)",
+"rect": [
+49.07,
+3.93,
+29.44,
+10.63
+],
+"text": "A level 1 sea monster. It is not shown in red like the Kraken, so it is not marked as hostile here. The rules say neutral or friendly monsters and ships can be ignored if you wish. You only <strong>have</strong> to Raid hostile ones before you interact with their quadrant.",
+"turn": "Fish 2 (ignoring the Whale)",
+"links": [
+"ocean",
+"ocean-actions"
+]
+},
+{
+"id": "ocean-q2-mystery",
+"ref": "2",
+"type": "ocean",
+"title": "Quadrant 2 – Mystery: Body floating on a plank of wood",
+"rect": [
+58.88,
+14.56,
+19.63,
+11.5
+],
+"text": "A <strong>mystery</strong>: something you can’t yet identify, sharing quadrant 2 with the Whale. Just like a mystery in the Wilds, you can use the <strong>Investigate</strong> action on it to find out more. It may hold a reward or be a trap, so investigate at your own risk. The Whale here is not marked as hostile, so you don’t need to Raid it first.",
+"turn": "Investigate 2 (Mystery – body on a plank)",
+"links": [
+"ocean-actions",
+"wilderness-actions"
+]
+},
+{
+"id": "ocean-q3-wreck",
+"ref": "3",
+"type": "ocean",
+"title": "Quadrant 3 – Shipwreck",
+"rect": [
+9.81,
+32.61,
+29.44,
+9.9
+],
+"text": "A <strong>shipwreck</strong>. Dredging a quadrant with a shipwreck makes <strong>five</strong> rolls on the treasure table instead of one. But this quadrant is shown in red because a hostile Kraken is guarding it, so you must <strong>Raid</strong> first.",
+"turn": "Raid 3 (Kraken), then Dredge 3 (Shipwreck)",
+"links": [
+"ocean-actions",
+"ocean"
+]
+},
+{
+"id": "ocean-q3-kraken",
+"ref": "3",
+"type": "ocean",
+"title": "Quadrant 3 – Monster: Kraken (3)",
+"rect": [
+9.81,
+42.5,
+29.44,
+10.63
+],
+"text": "A hostile level 3 sea monster, shown in red. You must <strong>Raid</strong> any hostile in a quadrant before you can interact with it (even before Fishing or Dredging). You don’t have to defeat it: you could Raid it, Dredge the wreck, and make a daring escape with “Move and Escape”. A sea monster is defeated when any <strong>two</strong> of its quadrants take wear equal to their toughness.",
+"turn": "Raid 3 (Kraken) – then give six sea combat orders",
+"links": [
+"sea-combat",
+"ocean-actions",
+"ships-and-sailors"
+]
+},
+{
+"id": "ocean-q4",
+"ref": "4",
+"type": "ocean",
+"title": "Quadrant 4 – Empty",
+"rect": [
+49.07,
+32.61,
+29.44,
+20.52
+],
+"text": "Quadrant 4 is back-right of your prow. It is empty, so you can Fish or Dredge it without Raiding anything first.",
+"turn": "Dredge 4",
+"links": [
+"ocean-actions"
+]
+},
+{
+"id": "ocean-ship",
+"ref": "Ship",
+"type": "ocean",
+"title": "Your ship: Sloop (1)",
+"rect": [
+29.44,
+19.51,
+29.44,
+3.49
+],
+"text": "Your ship sits in the centre of the map, its prow pointing up between quadrants 1 and 2. A <strong>Sloop</strong> is the level 1 ship made by a Shipyard: crew 4, flanks of toughness 2 with a Ballista each, aft toughness 1, deck capacity 0. If your ship is destroyed you return to base, it sinks, and you lose the whole ship’s inventory.",
+"turn": "Anchor (keep this map for next turn)",
+"links": [
+"ship-sloop",
+"ships",
+"ships-and-sailors"
+]
+},
+{
+"id": "ocean-port-flank",
+"ref": "Port",
+"type": "ocean",
+"title": "Port flank – Ballista 0/2",
+"rect": [
+29.44,
+23.0,
+14.8,
+8.3
+],
+"text": "The ship’s left (port) flank. It is armed with a <strong>Ballista</strong> (deals 1 wear) and has toughness 2. <strong>0/2</strong> shows the wear taken so far against its toughness. Ships can only Attack where they have weaponry; most can only attack locations 1 and 2.",
+"turn": "Attack 1",
+"links": [
+"ship-weaponry",
+"sea-combat",
+"ship-sloop"
+]
+},
+{
+"id": "ocean-starboard-flank",
+"ref": "Starbd",
+"type": "ocean",
+"title": "Starboard flank – Ballista 0/2",
+"rect": [
+44.24,
+23.0,
+14.64,
+8.3
+],
+"text": "The ship’s right (starboard) flank, also armed with a Ballista, toughness 2, no wear yet. Use <strong>Attack 2</strong> when an enemy is in your combat quadrant 2.",
+"turn": "Attack 2",
+"links": [
+"ship-weaponry",
+"sea-combat"
+]
+},
+{
+"id": "ocean-port-aft",
+"ref": "Aft",
+"type": "ocean",
+"title": "Port aft – 0/1",
+"rect": [
+29.44,
+31.3,
+14.8,
+7.71
+],
+"text": "The back-left of the ship: toughness 1, no weapon. If two <strong>adjacent</strong> quadrants of your ship take wear equal to their toughness, your ship is defeated, so keep enemies off your weak aft quadrants.",
+"turn": "Turn to Port / Turn to Starboard to bring your guns round",
+"links": [
+"ships-and-sailors",
+"sea-combat"
+]
+},
+{
+"id": "ocean-starboard-aft",
+"ref": "Aft",
+"type": "ocean",
+"title": "Starboard aft – 0/1",
+"rect": [
+44.24,
+31.3,
+14.64,
+7.71
+],
+"text": "The back-right of the ship: toughness 1, no weapon. A Sloop’s aft quadrants are its weakest point.",
+"turn": "Move (and Escape)",
+"links": [
+"ships-and-sailors",
+"sea-combat"
+]
+},
+{
+"id": "ocean-wind",
+"ref": "Wind",
+"type": "ocean",
+"title": "Wind direction",
+"rect": [
+80.22,
+21.83,
+18.22,
+7.28
+],
+"text": "The wind always blows in one of eight directions, shown by this arrow. Here it blows to the left (west). The wind is <strong>with you</strong> when you face the way it blows and <strong>against you</strong> when you face the opposite way. You can only Escape from sea combat with the wind with you.",
+"turn": "Turn to Port (to face west, with the wind)",
+"links": [
+"sea-combat"
+]
+},
+{
+"id": "ocean-ship-panel",
+"ref": "Ship",
+"type": "ocean",
+"title": "Ship panel – Sloop (1)",
+"rect": [
+0.0,
+86.32,
+98.44,
+4.66
+],
+"text": "Your status page lists the ship you are sailing. A player can only have one active ship on the Ocean at a time, though you can berth more with enough Docks.",
+"turn": null,
+"links": [
+"ships-and-sailors",
+"bld-dock"
+]
+},
+{
+"id": "ocean-crew",
+"ref": "Crew",
+"type": "ocean",
+"title": "Crew (Required: 4 | Current: 12)",
+"rect": [
+23.36,
+91.12,
+51.4,
+2.77
+],
+"text": "A Sloop needs a crew of 4 <strong>sailors</strong>, and 12 are aboard. If your crew drops below half the requirement (round down) while at sea, you immediately return to base. Your party must also fit within the ship’s maximum capacity.",
+"turn": null,
+"links": [
+"ships-and-sailors",
+"troops"
+]
+},
+{
+"id": "ocean-vets",
+"ref": "Party",
+"type": "ocean",
+"title": "Veteran Soldier (2) ×2",
+"rect": [
+0.0,
+94.03,
+37.38,
+2.62
+],
+"text": "Two Veteran Soldiers (2/2) in your party. They are not sailors, so they don’t count towards the crew requirement, but they do count against the ship’s capacity. They fight if you <strong>Board</strong> an enemy ship.",
+"turn": null,
+"links": [
+"troop-veteran-soldier",
+"party",
+"sea-combat"
+]
+},
+{
+"id": "ocean-sailors",
+"ref": "Party",
+"type": "ocean",
+"title": "Sailor (1) ×12",
+"rect": [
+0.0,
+96.65,
+37.38,
+2.77
+],
+"text": "Twelve Sailors (0/1), each counting 1 towards the crew requirement. Sailors come from a Maritime Outpost, 15 at a time.",
+"turn": null,
+"links": [
+"troop-sailor",
+"bld-maritime-outpost"
+]
+}
+]
+}
+]
+}

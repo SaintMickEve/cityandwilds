@@ -1,0 +1,584 @@
+{
+ "pages": [
+  {
+   "page": 1,
+   "src": "assets/img/sheet-page-1.png",
+   "w": 1105,
+   "h": 1317,
+   "title": "Page 1 – Character overview"
+  },
+  {
+   "page": 2,
+   "src": "assets/img/sheet-page-2.png",
+   "w": 1105,
+   "h": 1224,
+   "title": "Page 2 – Your city and base"
+  },
+  {
+   "page": 3,
+   "src": "assets/img/sheet-page-3.png",
+   "w": 1105,
+   "h": 1508,
+   "title": "Page 3 – Inventory and plans"
+  }
+ ],
+ "hotspots": [
+  {
+   "page": 1,
+   "id": "char-name",
+   "title": "Character name banner",
+   "text": "The black banner at the top of every turn page shows the name of your CW character &ndash; the Labyrinthe LARP character you registered on your character form.",
+   "links": [
+    "your-character"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    1.04,
+    97.28,
+    4.14
+   ]
+  },
+  {
+   "page": 1,
+   "id": "date-turn",
+   "title": "Date and Turn",
+   "text": "The date the turn was processed and which turn it is. Your very first sheet says <strong>Start</strong>. After that you play one Main Turn a month, and can opt in to a Half Turn as well.",
+   "links": [
+    "playing-the-game",
+    "turn-stages"
+   ],
+   "example": null,
+   "rect": [
+    47.16,
+    5.38,
+    51.36,
+    2.28
+   ]
+  },
+  {
+   "page": 1,
+   "id": "player",
+   "title": "Player",
+   "text": "Your real name. The GWM uses it to match the sheet to you, the player.",
+   "links": [
+    "your-character"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    9.94,
+    56.79,
+    2.28
+   ]
+  },
+  {
+   "page": 1,
+   "id": "location",
+   "title": "Location",
+   "text": "The zone you are currently in, and which city. <em>City (Halgar)</em> means you are in the City Zone in Halgar. Later this could say Wilderness or Ocean. You only pay upkeep, and only get outputs, from buildings in the zone you are in.",
+   "links": [
+    "city-zone",
+    "wilderness",
+    "ocean",
+    "bases-and-buildings"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    12.32,
+    56.79,
+    2.28
+   ]
+  },
+  {
+   "page": 1,
+   "id": "archetype",
+   "title": "Archetype",
+   "text": "The archetype you chose on your character form. This example is <strong>Sword Legend</strong>, which starts you with two extra sellswords. They always have the stats of the highest-ranking troop you can hire from the Hiring Hall.",
+   "links": [
+    "arch-sword-legend",
+    "archetypes"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    14.7,
+    56.79,
+    2.28
+   ]
+  },
+  {
+   "page": 1,
+   "id": "influence-fate",
+   "title": "Influence | Fate",
+   "text": "Your <strong>Influence points</strong> (left) and <strong>Fate points</strong> (right). Both start at 0. Influence is mostly spent to expand your base. Spend a Fate point as an action to undo a Chance Table result from this turn.",
+   "links": [
+    "influence-points",
+    "fate-points"
+   ],
+   "example": null,
+   "rect": [
+    59.51,
+    9.94,
+    39.01,
+    2.28
+   ]
+  },
+  {
+   "page": 1,
+   "id": "base",
+   "title": "Base",
+   "text": "The city your main base is in. Halgar here. When you leave the Wilderness you go back to this city unless you name another.",
+   "links": [
+    "bases-and-buildings",
+    "expanding-your-base"
+   ],
+   "example": null,
+   "rect": [
+    59.51,
+    12.32,
+    39.01,
+    2.28
+   ]
+  },
+  {
+   "page": 1,
+   "id": "chance",
+   "title": "Chance",
+   "text": "Results of the Chance Table rolls made at the start of the turn appear here. They are random events from between turns. This area is empty on a starting sheet.",
+   "links": [
+    "chance-tables",
+    "fate-points",
+    "turn-stages"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    17.18,
+    97.28,
+    8.9
+   ]
+  },
+  {
+   "page": 1,
+   "id": "upkeep",
+   "title": "Upkeep",
+   "text": "What was paid in upkeep this turn, paid left to right across your base. If a building's upkeep can't be paid in full, it takes a point of wear and produces nothing that turn.",
+   "links": [
+    "bases-and-buildings",
+    "turn-stages"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    26.19,
+    97.28,
+    4.66
+   ]
+  },
+  {
+   "page": 1,
+   "id": "outputs",
+   "title": "Outputs",
+   "text": "The big pink panel lists everything that happened on your turn: what your buildings produced, special outputs, the results of your actions and combats, and maps when you are in the Wilderness or Ocean. It is empty before your first turn.",
+   "links": [
+    "bases-and-buildings",
+    "playing-the-game",
+    "wilderness-actions"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    30.95,
+    97.28,
+    31.57
+   ]
+  },
+  {
+   "page": 1,
+   "id": "party",
+   "title": "Your Party",
+   "text": "The troops travelling with you. Each one is shown as <em>Name (level)</em>. The two <strong>Soldier (1)</strong> here fit the Sword Legend archetype's two extra sellswords. The order of your party matters in combat, and you can change it as a free action.",
+   "links": [
+    "party",
+    "troop-soldier",
+    "combat-queue",
+    "arch-sword-legend"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    90.27,
+    97.28,
+    8.8
+   ]
+  },
+  {
+   "page": 2,
+   "id": "city-name",
+   "title": "Your city",
+   "text": "Page two is about the city your base is in. This example is <strong>Halgar</strong>.",
+   "links": [
+    "city-zone"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    1.11,
+    97.28,
+    4.45
+   ]
+  },
+  {
+   "page": 2,
+   "id": "city-wants",
+   "title": "City Wants",
+   "text": "Things the city will buy from you, with the price for each. Use the <strong>Sell</strong> action. Example: Timber sells for 10s each and a Chart (any) for 300s each.",
+   "links": [
+    "wants-and-surplus",
+    "currency"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    8.13,
+    29.26,
+    17.82
+   ]
+  },
+  {
+   "page": 2,
+   "id": "city-funds",
+   "title": "City Funds",
+   "text": "The most the city can pay out for Wants. Funds refresh every turn, and if they can't cover a sale, the sale is rejected. This city has <strong>1000s</strong>.",
+   "links": [
+    "wants-and-surplus"
+   ],
+   "example": null,
+   "rect": [
+    30.49,
+    8.13,
+    29.01,
+    12.81
+   ]
+  },
+  {
+   "page": 2,
+   "id": "soldiers-wanted",
+   "title": "Special wants",
+   "text": "Notices like <em>Soldiers wanted! 50s each!</em> are extra wants. For example, a low-level Watchhouse and Jail puts Soldiers on the City's want list.",
+   "links": [
+    "wants-and-surplus",
+    "cap-watchhouse",
+    "troop-soldier"
+   ],
+   "example": null,
+   "rect": [
+    30.49,
+    21.05,
+    29.01,
+    4.9
+   ]
+  },
+  {
+   "page": 2,
+   "id": "city-surplus",
+   "title": "City Surplus",
+   "text": "Things you can buy from the city with the <strong>Buy</strong> action. Read <em>20x Wood(5) &ndash; 5s</em> as: pay 5s for 5 Wood, up to 20 times.",
+   "links": [
+    "wants-and-surplus",
+    "resources"
+   ],
+   "example": null,
+   "rect": [
+    59.51,
+    8.13,
+    39.01,
+    17.82
+   ]
+  },
+  {
+   "page": 2,
+   "id": "city-structures",
+   "title": "City Structures",
+   "text": "The city's Capital Buildings, with each one's current level in brackets. Each is linked to a World Stat and looked after by a Council member, and their levels give the Capital Effects below.",
+   "links": [
+    "capital-buildings",
+    "cap-governors-office",
+    "cap-city-bank",
+    "cap-watchhouse",
+    "cap-courthouse",
+    "cap-city-bastion",
+    "cap-ritual-halls",
+    "cap-noble-society",
+    "cap-hiring-hall"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    28.51,
+    97.28,
+    10.02
+   ]
+  },
+  {
+   "page": 2,
+   "id": "capital-effects",
+   "title": "Capital Effects",
+   "text": "The current effects of the city's Capital Buildings on your base. Here: Governor's Office (5) makes expanding cost two less Influence. Courthouse (2) lets outlaws act for an extra 1s. Ritual Halls (6) boosts Ritual Strikes and doubles them. Hiring Hall (4) adds Scouts to the Hiring Hall.",
+   "links": [
+    "cap-governors-office",
+    "cap-courthouse",
+    "cap-ritual-halls",
+    "cap-hiring-hall",
+    "outlawhood"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    41.09,
+    97.28,
+    12.58
+   ]
+  },
+  {
+   "page": 2,
+   "id": "your-base",
+   "title": "Your Base",
+   "text": "Your base grid starts at 4x4 squares. Upkeep is paid left to right, top row first. You can rearrange buildings as a free action.",
+   "links": [
+    "bases-and-buildings",
+    "expanding-your-base"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    56.12,
+    97.28,
+    2.78
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-farm-food",
+   "title": "Farm Food (1)",
+   "text": "A level 1 Farm &ndash; Food. It takes <strong>2 squares</strong>, which is why it fills two cells. It produces 15 Food and 10 Wastage for 10s upkeep.",
+   "links": [
+    "bld-farm-food"
+   ],
+   "example": null,
+   "rect": [
+    10.86,
+    61.58,
+    39.01,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-garrison",
+   "title": "Garrison (1)",
+   "text": "Billets up to 30 troops. Its special output makes 30 Soldiers. Upkeep: 30s, 1 Steel, 5 Wood, 1 Clothing, 1 Oil.",
+   "links": [
+    "bld-garrison",
+    "troop-rules"
+   ],
+   "example": null,
+   "rect": [
+    49.88,
+    61.58,
+    19.38,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-forge",
+   "title": "Forge (2)",
+   "text": "A level 2 Forge. It produces 3 Steel, and its special output turns [X] Ore into [3X] Steel. Upkeep: 100s and 1 Ore. You need the Forge (2) plan to keep a level 2 building working.",
+   "links": [
+    "bld-forge-2",
+    "bld-forge",
+    "upgrading-and-plans"
+   ],
+   "example": null,
+   "rect": [
+    69.26,
+    61.58,
+    19.51,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-barracks",
+   "title": "Barracks (1)",
+   "text": "Billets up to 120 troops. Upkeep: 30s and 1 Textile.",
+   "links": [
+    "bld-barracks",
+    "troop-rules"
+   ],
+   "example": null,
+   "rect": [
+    10.86,
+    70.94,
+    19.51,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-farm-wool",
+   "title": "Farm Wool (1)",
+   "text": "A Farm &ndash; Textiles (Wool) taking 2 squares. It produces 10 Wool for 10s upkeep.",
+   "links": [
+    "bld-farm-textiles"
+   ],
+   "example": null,
+   "rect": [
+    30.37,
+    70.94,
+    38.89,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-haberdashery",
+   "title": "Haberdashery (1)",
+   "text": "Turns Textiles into Clothing. It produces 1 Clothing for 10s and 1 Textile upkeep.",
+   "links": [
+    "bld-haberdashery"
+   ],
+   "example": null,
+   "rect": [
+    69.26,
+    70.94,
+    19.51,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-lumber",
+   "title": "Lumber Mill (1)",
+   "text": "Turns Wood into Timber. It produces 1 Timber for 10s, 1 Oil and 1 Wood upkeep.",
+   "links": [
+    "bld-lumber-mill"
+   ],
+   "example": null,
+   "rect": [
+    10.86,
+    80.29,
+    19.51,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-empty",
+   "title": "Empty squares",
+   "text": "Free squares where you can use the <strong>Build</strong> action. When the grid is full, use <strong>Expand</strong> to add squares.",
+   "links": [
+    "bases-and-buildings",
+    "expanding-your-base",
+    "buildings"
+   ],
+   "example": null,
+   "rect": [
+    30.37,
+    80.29,
+    58.4,
+    9.24
+   ]
+  },
+  {
+   "page": 2,
+   "id": "b-empty2",
+   "title": "More empty squares",
+   "text": "More room to grow. Buildings that need 2 squares carry on to the right and can wrap onto the next row.",
+   "links": [
+    "bases-and-buildings",
+    "buildings"
+   ],
+   "example": null,
+   "rect": [
+    10.86,
+    89.64,
+    77.9,
+    9.24
+   ]
+  },
+  {
+   "page": 3,
+   "id": "inventory-objects",
+   "title": "Inventory list",
+   "text": "The long table lists individual items you are holding. Some objects, such as charts, are tradeable and listed separately from your stock of materials. It is empty on a starting sheet.",
+   "links": [
+    "wilderness-actions",
+    "sending-and-collecting"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    0.9,
+    97.28,
+    52.26
+   ]
+  },
+  {
+   "page": 3,
+   "id": "plans",
+   "title": "Plans",
+   "text": "The building plans you own, with how many. You need a plan to upgrade a building to that level, and to keep a level 2+ building working. This example has plans for <strong>Forge (2)</strong> and <strong>Research Library (2)</strong>.",
+   "links": [
+    "upgrading-and-plans",
+    "bld-research-library",
+    "bld-forge-2"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    55.06,
+    97.28,
+    14.38
+   ]
+  },
+  {
+   "page": 3,
+   "id": "inventory",
+   "title": "Inventory",
+   "text": "Your stock: signets, materials and special objects. Here that is 1250 signets, 15 Food and a <strong>Golden Keystone</strong>, which you need to build any Level 3 building.",
+   "links": [
+    "currency",
+    "resources",
+    "upgrading-and-plans"
+   ],
+   "example": null,
+   "rect": [
+    1.23,
+    69.53,
+    97.28,
+    8.77
+   ]
+  },
+  {
+   "page": 3,
+   "id": "next-upkeep",
+   "title": "Next Turn Expected Upkeep",
+   "text": "The total your base will need next Main Turn. Make sure your inventory covers it, or buildings will take wear and stop producing.",
+   "links": [
+    "bases-and-buildings",
+    "turn-stages"
+   ],
+   "example": "Farm Food 10s + Garrison 30s, 1 Steel, 5 Wood, 1 Clothing, 1 Oil + Forge (2) 100s, 1 Ore + Barracks 30s, 1 Wool + Farm Wool 10s + Haberdashery 10s, 1 Wool + Lumber Mill 10s, 1 Oil, 1 Wood = <strong>200s, 1 Clothing, 2 Oil, 1 Ore, 1 Steel, 6 Wood, 2 Wool</strong>.",
+   "rect": [
+    1.23,
+    90.69,
+    97.28,
+    8.5
+   ]
+  }
+ ]
+}
